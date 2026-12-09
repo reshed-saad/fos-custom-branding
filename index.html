@@ -6385,24 +6385,24 @@ appHTML=function(){
  const h=uiAppBase(),t=S.screen=='leadD'?['Leads','View Lead']:S.screen=='oppD'?['Opportunities','View Opportunity']:null;
  return t?h.replace(new RegExp('>(\\s*)'+t[0]+'(\\s*)</(h1|h2|span|div|b)>'),'>$1'+t[1]+'$2</$3>'):h;
 };
-/* ============ Dashboard > Sales: Management Overview and Executive Overview. Names start with db / DB ============
+/* ============ Dashboard > Sales Overview and Sales Person Overview (two options directly under Dashboard). Names start with db / DB ============
    Rules: DASHBOARD/SALES_CRM_DASHBOARD_FINDINGS.md. Components C01-C19 of the CRMS template; colours from CRMS KITS/html/dashboards.
    No stage or status is read as Won, Lost, Open, Completed or Overdue. */
-const DB_SCR={dashMgmt:{t:'Management Overview',p:'m'},dashExec:{t:'Executive Overview',p:'e'}};
+const DB_SCR={dashMgmt:{t:'Sales Overview',p:'m'},dashExec:{t:'Sales Person Overview',p:'e'}};
 const DB_C=['#2EAD5F','#3B82F6','#F59E0B','#8B0A8B','#E41F07','#0E9384'],DB_NS='#9CA3AF';
 /* prototype-only sample values, used only where the prototype holds none. Units of GBP for 1 unit of the currency. Not real rates. */
 const DB_FX={GBP:1,USD:.79,EUR:.86,AED:.215,SAR:.21,INR:.0094,BDT:.0066,PKR:.0028,CHF:.89,JPY:.0052,CNY:.11};
 SPSET.db=Object.assign({m:true,e:true,rates:true},SPSET.db&&typeof SPSET.db=='object'?SPSET.db:{});
 const DB={trend:{dashMgmt:'mm',dashExec:'mm'},user:null,miss:0};
 
-NAVT[0][2].push(["Sales",'chart-line',[["Management Overview",'chart-bar',0,'dashMgmt'],["Executive Overview",'chart-line',0,'dashExec']]]);
+NAVT[0][2].push(["Sales Overview",'chart-bar',0,'dashMgmt'],["Sales Person Overview",'chart-line',0,'dashExec']);
 const dbSbBase=sbRows;
-sbRows=function(list,lv,path){return dbSbBase(list.filter(n=>!(DB_SCR[n[3]]&&!SPSET.db[DB_SCR[n[3]].p])&&!(path==='0'&&n[0]=='Sales'&&!SPSET.db.m&&!SPSET.db.e)),lv,path)};
+sbRows=function(list,lv,path){return dbSbBase(list.filter(n=>!(DB_SCR[n[3]]&&!SPSET.db[DB_SCR[n[3]].p])),lv,path)};
 
 function dbEnsure(){['dashMgmt','dashExec'].forEach(k=>{if(!S.L[k]){const [a,b]=presetRange('month');S.L[k]={sel:[S.lb],rng:{k:'month',a,b},page:1,q:'',cf:{}};DB.user=null}})}
 const dbGoBase=go;
 go=function(k){
- if(DB_SCR[k]){if(!SPSET.db[DB_SCR[k].p]){toast(MSG_PERM,'r');return}NAV.open['0']=true;NAV.open['0.'+NAVT[0][2].findIndex(n=>n[0]=='Sales')]=true;dbEnsure()}
+ if(DB_SCR[k]){if(!SPSET.db[DB_SCR[k].p]){toast(MSG_PERM,'r');return}NAV.open['0']=true;dbEnsure()}
  dbGoBase(k)};
 const dbResetBase=resetLists;
 resetLists=function(){dbResetBase();delete S.L.dashMgmt;delete S.L.dashExec;DB.user=null};
@@ -6583,7 +6583,7 @@ function dbSourceItems(leads){
  return out;
 }
 
-/* ---------- Management Overview ---------- */
+/* ---------- Sales Overview ---------- */
 function dbMgmtData(r,sel){
  const inB=x=>sel.includes(x.branch);
  const allL=S.data.leads.filter(l=>inB(l)&&l.createdAsLead!==false),allO=S.data.opps.filter(inB);
@@ -6648,7 +6648,7 @@ function dbMgmtHTML(){
  return head+dbNotes(cur,D.leads.length+D.opps.length>0)+h;
 }
 
-/* ---------- Executive Overview ---------- */
+/* ---------- Sales Person Overview ---------- */
 /* users who created or own a Lead, Opportunity or Activity created in the range; the logged-in user is always listed */
 function dbUsers(r){
  const set=new Set([ME]);
@@ -6703,7 +6703,7 @@ function dbSet(k,v){SPSET.db[k]=v;spSaveSet();render()}
 const dbPcBase=pcBodyHTML;
 pcBodyHTML=function(){
  const c=(k,l)=>`<label class="chk"><input type="checkbox" ${SPSET.db[k]?'checked':''} onchange="dbSet('${k}',this.checked)"> ${l}</label>`;
- return `<section><h4>Sales Dashboard</h4>${c('m','Management Overview permission')}${c('e','Executive Overview permission')}${c('demo','Include dashboard demo records')}${c('rates','Use sample exchange rates where none is set')}</section>`+dbPcBase();
+ return `<section><h4>Sales Dashboard</h4>${c('m','Sales Overview permission')}${c('e','Sales Person Overview permission')}${c('demo','Include dashboard demo records')}${c('rates','Use sample exchange rates where none is set')}</section>`+dbPcBase();
 };
 /* ============ Dashboard demo records (invented, for demos only). Every record carries dbDemo:true. Names start with dbd / DBD ============
    Dated from today: the last seven months and the same stretch a year earlier, so every date preset has figures to compare.
