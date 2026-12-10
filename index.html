@@ -1913,7 +1913,7 @@ input[type=checkbox],input[type=radio]{accent-color:var(--primary)}
 .pkw{background:var(--ui-surface);color:var(--ui-ink)}
 .rc{padding:4px 4px 20px}.rctb{min-width:900px}.rctb th,.rctb td{padding:0 9px}.rcv{white-space:nowrap}
 .ld-d{color:var(--ui-mut);font-size:12.5px;margin-top:2px}.ld-side p{font-size:13.5px;margin:0 0 8px}.ld{margin-top:8px}
-/* ===== Dashboard > Sales Overview (dbs-). Same components as the real Management dashboard (FMS-20414) ===== */
+/* ===== Dashboard > Sales (dbs-). Same components as the real Management dashboard (FMS-20414) ===== */
 .dbs{padding-bottom:8px;min-width:0}
 .dbs h1{font-size:21px;font-weight:700;margin:0;padding:2px 0 10px;border-bottom:1px solid var(--ui-line);color:var(--ui-ink)}
 .dbs-bar{display:flex;flex-wrap:wrap;justify-content:flex-end;align-items:center;gap:10px;margin:12px 0}
@@ -1930,13 +1930,13 @@ input[type=checkbox],input[type=radio]{accent-color:var(--primary)}
 @media (min-width:560px){.dbs-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (min-width:768px){.dbs-kpis{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media (min-width:1400px){.dbs-kpis{grid-template-columns:repeat(5,minmax(0,1fr))}}
-.dbs-kpi{position:relative;overflow:hidden;background:var(--ui-surface);border:1px solid var(--ui-line);border-radius:6px;padding:22px 14px 16px 22px;box-shadow:0 2px 6px rgba(0,0,0,.06);min-width:0}
+.dbs-kpi{position:relative;overflow:hidden;background:var(--ui-surface);border:1px solid var(--ui-line);border-radius:6px;padding:20px 14px 20px 22px;line-height:20px;box-shadow:0 2px 6px rgba(0,0,0,.06);min-width:0}
 .dbs-kpi>div:first-of-type{min-width:0}
-.dbs-kpi>div>p:first-child{padding-right:46px;min-height:42px}
+.dbs-kpi>div>p:first-child{padding-right:46px}
 .dbs-flag{position:absolute;top:0;left:0;width:26px;height:54px;fill:#1ABE17}
 .dbs-kpi.down .dbs-flag{fill:var(--danger)}
 .dbs-kpi p{margin:0;font-size:14px;color:var(--ui-mut)}
-.dbs-kpi h2{margin:6px 0 4px;font-size:17px;font-weight:700;color:var(--ui-ink);overflow-wrap:anywhere}
+.dbs-kpi h2{margin:4px 0;line-height:20px;font-size:17px;font-weight:700;color:var(--ui-ink);overflow-wrap:anywhere}
 .dbs-kpi p.dbs-chg{font-size:13px;color:#12800f;display:flex;flex-wrap:wrap;align-items:center;column-gap:5px}
 .dbs-kpi.down p.dbs-chg{color:var(--danger)}
 .dbs-chg span{color:var(--ui-mut)}.dbs-chg svg{width:13px;height:13px;margin-right:-2px}
@@ -1946,10 +1946,12 @@ input[type=checkbox],input[type=radio]{accent-color:var(--primary)}
 .dbs-spin{position:absolute;left:50%;top:50%;width:36px;height:36px;margin:-18px 0 0 -18px;border:3px solid transparent;border-top-color:var(--primary);border-right-color:var(--primary);border-bottom-color:var(--primary);border-radius:50%;animation:sp .8s linear infinite;pointer-events:none;z-index:2}
 .dbs-over{position:absolute;inset:0;z-index:20;background:rgba(40,40,40,.35);display:flex;justify-content:center;align-items:flex-start;padding-top:220px}
 .dbs-over img{width:112px;height:auto;position:sticky;top:40vh}
+/* five cards in a narrow row: less side padding, so titles and the change line stay on one line */
+@media (min-width:1400px) and (max-width:1599px){.dbs-kpi{padding-left:16px;padding-right:8px}.dbs-av{right:8px}.dbs-kpi p.dbs-chg{font-size:12px;column-gap:4px}}
 /* widgets */
 .dbs-wrap{position:relative}
 .dbs-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:14px}
-@media (min-width:992px){.dbs-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.dbs-w.full{grid-column:1/-1}}
+@media (min-width:992px){.dbs-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.dbs-w.full,.dbs-w.wide{grid-column:1/-1}}
 .dbs-w{position:relative;display:flex;flex-direction:column;min-width:0;height:420px;background:var(--ui-surface);border:1px solid var(--ui-line);border-radius:6px;overflow:hidden;box-shadow:0 2px 6px rgba(0,0,0,.05)}
 .dbs-w.full{height:auto;min-height:260px}
 .dbs-wh{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:56px;padding:6px 14px 6px 22px;background:var(--primary);color:#fff;flex:0 0 auto}
@@ -6383,16 +6385,16 @@ appHTML=function(){
  const h=uiAppBase(),t=S.screen=='leadD'?['Leads','View Lead']:S.screen=='oppD'?['Opportunities','View Opportunity']:null;
  return t?h.replace(new RegExp('>(\\s*)'+t[0]+'(\\s*)</(h1|h2|span|div|b)>'),'>$1'+t[1]+'$2</$3>'):h;
 };
-/* ============ Dashboard > Sales Overview (FMS-20414). Names start with db / DB ============
+/* ============ Dashboard > Sales (FMS-20414). Names start with db / DB ============
    One screen, same components as the Management dashboard. Only the logged-in branch (S.lb). Nothing on the screen is saved. */
-const DB_SCR={dashSales:{t:'Sales Overview'}};
+const DB_SCR={dashSales:{t:'Sales'}};
 /* prototype-only sample values, used only where the prototype holds none. Units of GBP for 1 unit of the currency. Not real rates. */
 const DB_FX={GBP:1,USD:.79,EUR:.86,AED:.215,SAR:.21,INR:.0094,BDT:.0066,PKR:.0028,CHF:.89,JPY:.0052,CNY:.11};
 const DB_NOVIEW='Sorry, you do not have permission to view the resource. We taking you back to landing page.';
 /* stored switches: the old key m (view permission) is carried over to view; the old key e is dropped */
 SPSET.db=(old=>{const o=old&&typeof old=='object'?old:{};const n={view:o.view!==undefined?o.view!==false:o.m!==false,rates:o.rates!==false,demo:o.demo!==false};return n})(SPSET.db);
 const DB_PRE=[['month','This Month','As of this month'],['today','This Month','As of today'],['last','Last Month'],['two','This Two Months'],['quarter','This Quarter'],['lquarter','Last Quarter']];
-const DB_TITLE={time:'Estimated Revenue and Estimated Profit over Time',lcc:'Leads Created vs Converted',src:'Leads by Source',lbp:'Leads Owned by Sales Person',obp:'Opportunities Owned by Sales Person',rbp:'Estimated Revenue and Estimated Profit by Sales Person',party:'Top 5 Parties by Estimated Revenue',lane:'Top 5 Trade Lanes',perf:'Sales Person Performance'};
+const DB_TITLE={time:'Estimated Revenue vs Estimated Profit',lcc:'Leads Created vs Converted',src:'Leads by Source',lbp:'Leads Owned by Sales Person',obp:'Opportunities Owned by Sales Person',trv:'Top 5 Sales Persons by Estimated Revenue',tpr:'Top 5 Sales Persons by Estimated Profit',party:'Top 5 Parties by Estimated Revenue',lane:'Top 5 Trade Lanes',perf:'Sales Person Performance'};
 const DB_CARDS=['c0','c1','c3','c4','c5'],DB_ALL=[...DB_CARDS,...Object.keys(DB_TITLE)];
 const DB_VIEWS=[['pie','Pie Chart','M11 2v20c-5.07-.5-9-4.79-9-10s3.93-9.5 9-10zm2.03 0v8.99H22c-.47-4.74-4.24-8.52-8.97-8.99zm0 11.01V22c4.74-.47 8.5-4.25 8.97-8.99h-8.97z'],
  ['bar','Bar Chart','M5 9.2h3V19H5zM10.6 5h2.8v14h-2.8zm5.6 8H19v6h-2.8z'],
@@ -6402,7 +6404,7 @@ let DB=null,dbTimers=[];
 /* defaults on every open: range, M/M, each widget's view and paging */
 function dbDefaults(){
  const [a,b]=dbRange('month');
- DB={rng:{k:'month',a,b},mode:'mm',view:{time:'line',lcc:'line',src:'pie',lbp:'pie',obp:'pie',rbp:'bar',party:'bar',lane:'bar',perf:'table'},pg:{},size:{},pend:new Set(),over:false,spec:{},br:S.lb};
+ DB={rng:{k:'month',a,b},mode:'mm',view:{time:'line',lcc:'line',src:'pie',lbp:'pie',obp:'pie',trv:'bar',tpr:'bar',party:'bar',lane:'bar',perf:'table'},pg:{},size:{},pend:new Set(),over:false,spec:{},br:S.lb};
 }
 
 /* ---------- dates and periods ---------- */
@@ -6437,7 +6439,7 @@ const dbCreated=r=>r.createdDate||r.d||(r.startInstant?actDay(r):'');
 /* the conversion instant is stored in UTC; its day is taken in the browser's time zone */
 function dbConvDay(l){
  if((l.convStatus||'Pending')!='Converted')return null;
- return l.convertedAt?dayKey(l.convertedAt,devId()):l.md||null;
+ return l.convertedAt?dayKey(l.convertedAt,devId()):null;
 }
 /* latest rate to the Branch Currency: the branch's rate tables first, then the sample values (switch). null = no rate */
 function dbRate(cur,bc,br){
@@ -6464,7 +6466,7 @@ function dbData(r){
   opps:opps.filter(x=>dbIn(dbCreated(x.o),r)),closing:opps.filter(x=>dbIn(x.o.closure,r))};
 }
 /* converted at any time up to today */
-const dbEver=(l,today)=>{const d=dbConvDay(l);return !!d&&d<=today};
+const dbEver=(l,today)=>{if((l.convStatus||'Pending')!='Converted')return false;const d=dbConvDay(l);return !d||d<=today};
 const dbPerson=x=>x.owner||'Not Set';
 const dbByCount=(a,b)=>b[1].length-a[1].length||String(a[0]).localeCompare(String(b[0]));
 /* every value with at least one record in the range, highest count first */
@@ -6476,9 +6478,10 @@ const dbMode=o=>/^Air/.test(o.svc||'')?'Air':/^Sea/.test(o.svc||'')?'Sea':/^Inla
 function dbLanes(D){
  return [...dbGroup(D.opps.filter(x=>x.o.lane),x=>x.o.lane+(dbMode(x.o)?` (${dbMode(x.o)})`:''))].sort(dbByCount).slice(0,5).map(([n,l])=>({n,v:l.length}));
 }
-function dbByOwnerMoney(D){
- return [...dbGroup(D.opps,x=>dbPerson(x.o))].filter(g=>g[1].some(x=>x.rev!=null))
-  .map(([n,l])=>({n,rev:dbSum(l.map(x=>x.rev)),pro:dbSum(l.map(x=>x.pro))})).sort((a,b)=>b.rev-a.rev||a.n.localeCompare(b.n)).slice(0,10);
+/* Top 5 owners by one amount ('rev' or 'pro'). A person with no such amount does not show */
+function dbTopPersons(D,k){
+ return [...dbGroup(D.opps,x=>dbPerson(x.o))].filter(g=>g[1].some(x=>x[k]!=null))
+  .map(([n,l])=>({n,v:dbSum(l.map(x=>x[k]))})).sort((a,b)=>b.v-a.v||a.n.localeCompare(b.n)).slice(0,5);
 }
 function dbPerf(D){
  const names=new Set([...D.leads.map(dbPerson),...D.opps.map(x=>dbPerson(x.o)),...D.closing.map(x=>dbPerson(x.o))]);
@@ -6492,7 +6495,7 @@ function dbPerf(D){
 function dbHeader(){
  const r=DB.rng,multi=dbMulti(r);
  const seg=(v,l,off)=>`<button type="button" class="${DB.mode==v?'on':''}" aria-pressed="${DB.mode==v}" ${off?'disabled':''} onclick="dbSetMode('${v}')">${l}</button>`;
- return `<h1>Sales Overview</h1><div class="dbs-bar">
+ return `<h1>Sales</h1><div class="dbs-bar">
   <button type="button" class="dbs-date" aria-label="Date Range" aria-haspopup="true" onclick="dbRangeMenu(event)">${ti('calendar')}<span>${uiRng(r.a)} - ${uiRng(r.b)}</span></button>
   <span class="dbs-tl">Trend Analysis</span><div class="dbs-seg" role="group" aria-label="Trend Analysis">${seg('mm','M/M',multi)}${seg('yy','Y/Y')}</div>
   <button type="button" class="dbs-rf" aria-label="Refresh" title="Refresh" onclick="dbRefresh()">${ti('refresh')}</button></div>`;
@@ -6504,7 +6507,8 @@ const dbClosePop=()=>{S.pop=null;renderPop()};
 function dbSetRange(k,a,b){DB.rng={k,a,b};if(dbMulti(DB.rng))DB.mode='yy';DB.pg={};dbClosePop();dbReload()}
 function dbSetPreset(k){const [a,b]=dbRange(k);dbSetRange(k,a,b)}
 function dbSetMode(v){if(DB.mode==v||(v=='mm'&&dbMulti(DB.rng)))return;DB.mode=v;dbReload(DB_CARDS)}
-function dbRefresh(){dbClosePop();const keep=DB.view;dbDefaults();DB.view=keep;dbReload()}
+/* Refresh keeps range, M/M or Y/Y, views and page size; tables go back to page 1 */
+function dbRefresh(){dbClosePop();DB.pg={};dbReload()}
 /* Custom Range: two months, month and year lists, arrows, Cancel and Apply (as on the Management screen) */
 function dbCustom(){
  const a=pd(DB.rng.a);DB.cal={a:DB.rng.a,b:DB.rng.b,vm:a.getMonth(),vy:a.getFullYear()};
@@ -6584,16 +6588,17 @@ function dbModel(id,{D}){
   return {cats:bk.map(b=>b.l),full,series,money:m,axis:m?bc:'Leads',cols:['Date',...series.map(s=>s.n)],rows:full.map((d,i)=>[d,...series.map(s=>m?money(s.v[i]):s.v[i])]),
    empty:!series.some(s=>s.v.some(Boolean))};
  }
- const count=(items,head,unit,axis)=>{const tot=dbSum(items.map(x=>x.v));
+ /* charts show the top 5 and "Others"; the table lists every item */
+ const count=(all,head,unit,axis)=>{const tot=dbSum(all.map(x=>x.v)),rest=all.slice(5),items=rest.length?[...all.slice(0,5),{n:'Others',v:dbSum(rest.map(x=>x.v))}]:all;
+  const pct=x=>(x.v/tot*100).toFixed(1)+'%';
   return {cats:items.map(x=>x.n),series:[{n:unit,v:items.map(x=>x.v)}],axis,legend:items.map(x=>`${x.n} - ${x.v}`),
-   tips:items.map(x=>`${x.n}: ${x.v} (${(x.v/tot*100).toFixed(1)}%)`),cols:[head,unit,'%'],rows:items.map(x=>[x.n,x.v,(x.v/tot*100).toFixed(1)+'%']),empty:!tot}};
+   tips:items.map(x=>`${x.n}: ${x.v} (${pct(x)})`),cols:[head,unit,'%'],rows:all.map(x=>[x.n,x.v,pct(x)]),empty:!tot}};
  if(id=='src')return count(dbCounts(D.leads.filter(l=>l.source),l=>l.source),'Source','Leads','Leads');
  if(id=='lbp')return count(dbCounts(D.leads,dbPerson),'Sales Person','Leads','Leads');
  if(id=='obp')return count(dbCounts(D.opps,x=>dbPerson(x.o)),'Sales Person','Opportunities','Opportunities');
- if(id=='rbp'){const o=dbByOwnerMoney(D);
-  return {cats:o.map(x=>x.n),series:[{n:'Estimated Revenue',v:o.map(x=>x.rev)},{n:'Estimated Profit',v:o.map(x=>x.pro)}],money:true,axis:bc,
-   tips:o.map(x=>`${x.n}\nEstimated Revenue: ${money(x.rev)}\nEstimated Profit: ${money(x.pro)}`),legend:o.map(x=>`${x.n} - ${money(x.rev)}`),
-   cols:['Sales Person','Estimated Revenue','Estimated Profit'],rows:o.map(x=>[x.n,money(x.rev),money(x.pro)]),empty:!o.length}}
+ if(id=='trv'||id=='tpr'){const lab=id=='trv'?'Estimated Revenue':'Estimated Profit',o=dbTopPersons(D,id=='trv'?'rev':'pro');
+  return {cats:o.map(x=>x.n),series:[{n:lab,v:o.map(x=>x.v)}],money:true,axis:bc,legend:o.map(x=>`${x.n} - ${money(x.v)}`),
+   tips:o.map(x=>`${x.n}\n${lab}: ${money(x.v)}`),cols:['Sales Person',lab],rows:o.map(x=>[x.n,money(x.v)]),empty:!o.length}}
  if(id=='party'){const o=dbParties(D);
   return {cats:o.map(x=>x.n),series:[{n:'Estimated Revenue',v:o.map(x=>x.v)}],money:true,axis:bc,legend:o.map(x=>`${x.n} - ${money(x.v)}`),
    tips:o.map(x=>`${x.n}\nOpportunities: ${x.count}\nEstimated Revenue: ${money(x.v)}`),cols:['Party','Opportunities','Estimated Revenue'],rows:o.map(x=>[x.n,x.count,money(x.v)]),empty:!o.length}}
@@ -6603,7 +6608,7 @@ function dbModel(id,{D}){
 }
 /* Management table with "Items per page" and previous / next */
 function dbTable(id,cols,rows,foot){
- const sizes=[5,10,25,50],size=DB.size[id]||(id=='perf'?10:5),tot=rows.length,pages=Math.max(1,Math.ceil(tot/size));
+ const sizes=[5,10,25,50],size=DB.size[id]||5,tot=rows.length,pages=Math.max(1,Math.ceil(tot/size));
  const pg=Math.min(DB.pg[id]||1,pages),st=(pg-1)*size,part=rows.slice(st,st+size);
  const cell=(c,i,tag)=>`<${tag}${i?' class="n"':''}>${esc(String(c))}</${tag}>`;
  const body=tot?part.map(r=>`<tr data-vt="${esc(cols.map((h,i)=>`${h}: ${r[i]}`).join('\n'))}">${r.map((c,i)=>cell(c,i,'td')).join('')}</tr>`).join(''):`<tr><td class="none" colspan="${cols.length}">No Data Found</td></tr>`;
@@ -6623,12 +6628,12 @@ function dbWidget(id,ctx){
  let body;
  if(id=='perf'){
   const {rows,total}=dbPerf(ctx.D),line=r=>[r.n,r.leads,r.opps,dbMoney(r.rev),dbMoney(r.pro),r.close,r.conv,r.leads?(r.conv/r.leads*100).toFixed(1)+'%':'—'];
-  body=dbTable(id,['Sales Person','Lead Count','Opportunity Count','Estimated Revenue','Estimated Profit','Estimated Closures','Converted Count','Converted %'],rows.map(line),line(total));
+  body=dbTable(id,['Sales Person','No. of Leads','No. of Opportunities','Estimated Revenue','Estimated Profit','Estimated Closures','Converted Leads','Converted %'],rows.map(line),line(total));
  }else{
   const m=dbModel(id,ctx);DB.spec[id]=m;
   body=view=='table'?dbTable(id,m.cols,m.empty?[]:m.rows):m.empty?'<div class="dbs-none">No Data Found</div>':`<div class="dbs-chart" data-w="${id}"></div>`;
  }
- return `<section class="dbs-w${id=='perf'?' full':''}" id="dbs-w-${id}"><div class="dbs-wh"><h3 title="${title}">${title}</h3><span class="dbs-acts">${btns}</span></div><div class="dbs-wb">${body}${DB.pend.has(id)?'<span class="dbs-spin" role="status" aria-label="Loading..."></span>':''}</div></section>`;
+ return `<section class="dbs-w${id=='perf'?' full':id=='time'?' wide':''}" id="dbs-w-${id}"><div class="dbs-wh"><h3 title="${title}">${title}</h3><span class="dbs-acts">${btns}</span></div><div class="dbs-wb">${body}${DB.pend.has(id)?'<span class="dbs-spin" role="status" aria-label="Loading..."></span>':''}</div></section>`;
 }
 
 /* ---------- charts: inline SVG drawn at the card's real size, in tints of the primary colour ---------- */
@@ -6700,7 +6705,7 @@ function dbHTML(){
 }
 
 /* ---------- menu, permission, open, branch change ---------- */
-NAVT[0][2].push(["Sales Overview",'tachometer-alt',0,'dashSales']);
+NAVT[0][2].push(["Sales",'tachometer-alt',0,'dashSales']);
 const dbSbBase=sbRows;
 sbRows=function(list,lv,path){return dbSbBase(list.filter(n=>!(n[3]=='dashSales'&&!SPSET.db.view)),lv,path)};
 function dbDeny(){toast(DB_NOVIEW,'dbi');const t=$('toast').lastElementChild,i=t&&t.querySelector('i');if(i)i.className='ti ti-info-circle'}
@@ -6731,21 +6736,26 @@ function dbSet(k,v){SPSET.db[k]=v;spSaveSet();render()}
 const dbPcBase=pcBodyHTML;
 pcBodyHTML=function(){
  const c=(k,l)=>`<label class="chk"><input type="checkbox" ${SPSET.db[k]?'checked':''} onchange="dbSet('${k}',this.checked)"> ${l}</label>`;
- return `<section><h4>Sales Dashboard</h4>${c('view','Sales Overview permission (View)')}${c('demo','Include dashboard demo records')}${c('rates','Use sample exchange rates where none is set')}</section>`+dbPcBase();
+ return `<section><h4>Sales Dashboard</h4>${c('view','Sales permission (View)')}${c('demo','Include dashboard demo records')}${c('rates','Use sample exchange rates where none is set')}</section>`+dbPcBase();
 };
 /* ============ Dashboard demo records (invented, for demos only). Every record carries dbDemo:true. Names start with dbd / DBD ============
    Dated from today: the last seven months and the same stretch a year earlier, so every date preset has figures to compare.
    Made for branch A and for the logged-in branch. Demo users are listed in SPSET.dbDemoUsers. Prototype Controls > Sales Dashboard switches them off. */
-const DBD_VER=3;
+const DBD_VER=5;
 const DBD_NAMES=['Bluewater','Redstone','Silverline','Greenfield','Northgate','Eastport','Summit','Lakeside','Ironbridge','Maplewood','Sunridge','Clearwater','Oakhaven','Falcon','Meridian','Harborview','Stonecrest','Brightpath','Westfield','Pinecrest'];
 const DBD_KIND=['Textiles','Foods','Electronics','Pharma','Motors','Chemicals','Furnishings','Apparel'];
 const DBD_LANES=[['DXB-LHR','United Arab Emirates','United Kingdom','Air Shipment'],['PVG-LHR','China','United Kingdom','Air Shipment'],['Shanghai-Felixstowe','China','United Kingdom','Sea Shipment'],['Mundra-Southampton','India','United Kingdom','Sea Shipment'],['FRA-DXB','Germany','United Arab Emirates','Air Shipment'],['Chattogram-Rotterdam','Bangladesh','Netherlands','Sea Shipment']];
 /* 0-6 own leads and opportunities, 7 only opportunities, 8 only an Estimated Closure Date in the current month, 9 no record at all */
 const DBD_USERS=['Nadia Karim','Daniel Okafor','Priya Nair','Lucas Meyer','Mei Chen','Arif Hossain','Elena Rossi','Tom Baker','Grace Mensah','Yuki Tanaka'];
+const DBD_EXTRA=['Joe','Nina','Lina','Amir'];
+/* current month: lead sources (blank = no Source) and lanes, set so the Top 5 + "Others" rules can be seen */
+const DBD_SRC0=[['Trade Show',6],['Seminar',4],['Website',3],['Cold Call',2],['Partner',2],['Referral',2],['Exhibition',1],['LinkedIn',1],['',4]].flatMap(([n,c])=>Array(c).fill(n));
+const DBD_SRC1=['Advertisement','Trade Show','Seminar','Website','Cold Call'];
+const DBD_LANE0=[0,'low',1,2,0,'low',3,1,2,4];
 
 function dbdUsersAdd(){
  const mine=SPSET.dbDemoUsers||(SPSET.dbDemoUsers=[]);let ch=false;
- DBD_USERS.forEach(n=>{if(!SPSET.users.some(u=>u.toLowerCase()==n.toLowerCase())&&SPSET.users.length<30){SPSET.users.push(n);SPSET.ub[n]='A';if(!mine.includes(n))mine.push(n);ch=true}});
+ [...DBD_USERS,...DBD_EXTRA].forEach(n=>{if(!SPSET.users.some(u=>u.toLowerCase()==n.toLowerCase())&&SPSET.users.length<30){SPSET.users.push(n);SPSET.ub[n]='A';if(!mine.includes(n))mine.push(n);ch=true}});
  if(ch){spApplyUsers();spSaveSet()}
 }
 function dbdUsersRemove(){
@@ -6762,16 +6772,16 @@ function dbdRemove(br){
 }
 function dbdAdd(br){
  const today=spToday(),t=pd(today),y=t.getFullYear(),m=t.getMonth(),pre='DBD'+br;
- const base=SPSET.users.filter(u=>!DBD_USERS.includes(u)).slice(0,4);
+ const base=SPSET.users.filter(u=>!DBD_USERS.includes(u)&&!DBD_EXTRA.includes(u)).slice(0,4);
  const full=[...base,...DBD_USERS.slice(0,7)],onlyOpps=DBD_USERS[7],onlyClose=DBD_USERS[8];
  const stages=tab=>[...stgRows(tab)].filter(r=>r.status=='Active').sort((a,b)=>a.order-b.order).map(r=>r.name);
  const LS=stages('Lead Stage'),OS=stages('Opportunity Stage'),AS=stages('Activity Status');
  /* leads per user: current month, last month, the same month a year ago, any other month */
- const NUM={0:[5,4,4,3,3,2,2,2,1,1,1],1:[4,3,3,3,2,2,2,1,1,1,1],12:[3,2,2,2,2,1,1,1,1,0,0]};
+ const NUM={12:[3,2,2,2,2,1,1,1,1,0,0]};
  const day=(first,n)=>ymd(new Date(first.getFullYear(),first.getMonth(),n));
  const at=(d,h)=>`${d}T${pad(h)}:00:00.000Z`;
  const month=back=>{const first=new Date(y,m-back,1);return [first,back?new Date(y,m-back+1,0).getDate():t.getDate()]};
- let n=0,on=Math.max(0,...S.data.opps.map(o=>+o.no||0)),an=0,iq=0,qt=0,lc=0,oc=0;
+ let lc0=0,n=0,on=Math.max(0,...S.data.opps.map(o=>+o.no||0)),an=0,iq=0,qt=0,lc=0,oc=0;
  const mkLead=(u,cd,conv,extra)=>{
   const k=n++,name=`${DBD_NAMES[k%DBD_NAMES.length]} ${DBD_KIND[(k*3+Math.floor(k/DBD_NAMES.length))%DBD_KIND.length]}`;
   const lead={id:pre+'L'+k,dbDemo:true,name:S.data.leads.some(l=>l.name==name)?name+' '+br+k:name,loc:'Dover, United Kingdom',city:'Dover',country:'United Kingdom',state:'',zip:'',a1:'Demo Park '+(k+1),a3:'',addr:`Demo Park ${k+1}, Dover, United Kingdom`,
@@ -6781,23 +6791,29 @@ function dbdAdd(br){
   S.data.leads.push(lead);lc++;return lead;
  };
  const mkOpp=(u,party,cd,closure,extra)=>{
-  const k=on++,j=oc++,ln=DBD_LANES[(j+Math.floor(j/5))%DBD_LANES.length],cur=['GBP','USD','EUR','GBP','AED'][j%5];
+  const k=on++,j=oc++,w=cd.slice(0,7)==today.slice(0,7)?DBD_LANE0[j%DBD_LANE0.length]:(j+Math.floor(j/5))%DBD_LANES.length,ln=w=='low'?['dxb-lhr',...DBD_LANES[0].slice(1)]:DBD_LANES[w],cur=['GBP','USD','EUR','GBP','AED'][j%5];
   const rev=(18+((j*37)%140))*1000*(cur=='AED'?3:1),profit=Math.round(rev*(10+j%7)/100);
   const o={id:pre+'O'+j,dbDemo:true,no:k+1,n:`${party} - ${ln[0]} ${ln[3]=='Air Shipment'?'Air':'Sea'} Freight`,party,ploc:'Dover, United Kingdom',contact:'',start:cd,closure,owner:u,createdBy:u,createdDate:cd,d:cd,branch:br,
    stage:OS[j%OS.length],type:['New Business','Bid','Expansion','Routing Order'][j%4],pri:'Medium',notes:'Demo record for the Sales dashboard',svc:ln[3],dir:'Import',move:'',orig:ln[1],dest:ln[2],lane:ln[0],inco:'DAP',recur:'One Time',vol:'',ship:'',source:'',sjt:'',comm:'',commodity:'',
    cur,rev:`${cur} ${rev.toLocaleString('en-US')}`,profit:`${cur} ${profit.toLocaleString('en-US')}`,eprofit:profit,prob:0,
    inquiries:j%2?[]:[{no:'INQ-D'+br+pad(++iq),createdDate:cd,status:'New',deleted:false}],quotations:j%4?[]:[{no:'QTN-D'+br+pad(++qt),createdDate:cd,status:'Open',deleted:false,fromInquiry:''}]};
   if(j%9==8)Object.assign(o,{lane:'',orig:'',dest:'',n:`${party} - Freight`});
+  if(j%9==8)Object.assign(o,{svc:'Service Job',sjt:'Customs Clearance'});
+  else if(j%7==3)Object.assign(o,{svc:'Inland Shipment',lane:'Jebel Ali-Riyadh',orig:'United Arab Emirates',dest:'Saudi Arabia',n:`${party} - Jebel Ali-Riyadh Inland Freight`});
   Object.assign(o,extra);S.data.opps.push(o);return o;
  };
  [0,1,2,3,4,5,6,11,12,13,14,15,16,17].forEach(back=>{
   const [first,days]=month(back);
-  full.forEach((u,ui)=>{
-   const count=(NUM[back]||[1,1,1,1,1,1,1,1,1,1,1])[ui],mine=[];
+  /* this month: eight owners with fixed counts. Last month: four owners and five sources, so no "Others" */
+  const people=back?full:[...base,...DBD_EXTRA];
+  people.forEach((u,ui)=>{
+   const count=back==0?[7,5,4,3,2,2,1,1][ui]:back==1?[7,5,4,3][ui]||0:(NUM[back]||[1,1,1,1,1,1,1,1,1,1,1])[ui],mine=[];
    for(let i=0;i<count;i++){
     const cd=day(first,1+(i*2+ui)%days);
     let cvd=addDays(cd,2+i%4);const lim=back?day(first,days):today;if(cvd>lim)cvd=lim;
-    mine.push(mkLead(u,cd,(i+ui)%3==0?at(cvd,6):null));
+    /* three leads this month are converted but have no conversion date */
+    const noDate=!back&&ui<3&&i==1,src=back==0?{source:DBD_SRC0[(lc0++*7)%DBD_SRC0.length]}:back==1?{source:DBD_SRC1[(i+ui)%5]}:{};
+    mine.push(mkLead(u,cd,!noDate&&(i+ui)%3==0?at(cvd,6):null,noDate?{...src,convStatus:'Converted'}:src));
    }
    const list=mine.length?[...mine,mine[0]]:[];
    const myOpps=list.map((l,i)=>{
@@ -6817,14 +6833,14 @@ function dbdAdd(br){
     if(!back)for(let i=0;i<3;i++)add(addDays(today,1+i*2+ui%2),4+i,i);
    }
   });
-  if([0,1,12].includes(back))for(let i=0;i<2;i++)mkOpp(onlyOpps,i?'Atlas Freight Partners':'Corvid Trading',day(first,1+(i*3)%days),addDays(day(first,1),50+i*10),{});
+  if([0,12].includes(back))for(let i=0;i<2;i++)mkOpp(onlyOpps,i?'Atlas Freight Partners':'Corvid Trading',day(first,1+(i*3)%days),addDays(day(first,1),50+i*10),{});
  });
  const [cur0]=month(0),[prev,prevDays]=month(1),[old]=month(2);
  /* only an Estimated Closure Date in the current month */
  for(let i=0;i<2;i++)mkOpp(onlyClose,i?'Halcyon Imports':'Juniper Exports',day(old,6+i*8),day(cur0,12+i*5),{});
  /* created last month, converted this month; and one converted at 22:30 UTC on the last day of last month */
- mkLead(base[0],day(prev,Math.min(20,prevDays)),at(day(cur0,Math.min(3,t.getDate())),9),{id:pre+'LLATE'});
- mkLead(base[1]||base[0],day(prev,Math.min(24,prevDays)),`${day(prev,prevDays)}T22:30:00.000Z`,{id:pre+'LMID'});
+ mkLead(base[0],day(prev,Math.min(20,prevDays)),at(day(cur0,Math.min(3,t.getDate())),9),{id:pre+'LLATE',source:DBD_SRC1[0]});
+ mkLead(base[1]||base[0],day(prev,Math.min(24,prevDays)),`${day(prev,prevDays)}T22:30:00.000Z`,{id:pre+'LMID',source:DBD_SRC1[1]});
  /* special amounts in the current month: no exchange rate, blank revenue, blank profit */
  const d1=day(cur0,Math.min(2,t.getDate())),cl=day(cur0,20);
  mkOpp(base[0],'Santos Coffee Export',d1,cl,{cur:'BRL',rev:'BRL 90,000',profit:'BRL 9,000',eprofit:9000});
