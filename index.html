@@ -1913,107 +1913,105 @@ input[type=checkbox],input[type=radio]{accent-color:var(--primary)}
 .pkw{background:var(--ui-surface);color:var(--ui-ink)}
 .rc{padding:4px 4px 20px}.rctb{min-width:900px}.rctb th,.rctb td{padding:0 9px}.rcv{white-space:nowrap}
 .ld-d{color:var(--ui-mut);font-size:12.5px;margin-top:2px}.ld-side p{font-size:13.5px;margin:0 0 8px}.ld{margin-top:8px}
-/* ===== Dashboard > Sales (db-). Colours and card patterns from CRMS KITS/html/dashboards ===== */
-.db-ph{display:flex;align-items:center;justify-content:space-between}
-.db-filters{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-left:auto}
-.db-filters .allmy button{height:100%}
-.db-rf{width:38px;justify-content:center}
-.db-user{display:flex;align-items:center;gap:6px;height:38px;border:1px solid var(--ui-line);border-radius:5px;background:var(--ui-surface);padding:0 8px;color:var(--ui-ink)}
-.db-user select{border:0;background:transparent;color:var(--ui-ink);font:inherit;font-size:13px;max-width:190px;height:100%}
-.db-user option{background:var(--ui-surface)}
-.db-note{display:flex;align-items:center;gap:8px;flex-wrap:wrap;border:1px dashed var(--ui-line);background:var(--ui-surface);border-radius:5px;padding:7px 12px;margin-bottom:10px;font-size:12.5px;color:var(--ui-mut)}
-.db-note.warn{border-color:#F59E0B}
-.db{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:14px;padding-bottom:8px}
-.db-col{min-width:0;display:flex}
-.db-col.c3{grid-column:span 3}.db-col.c4{grid-column:span 4}.db-col.c6{grid-column:span 6}.db-col.c8{grid-column:span 8}.db-col.c12{grid-column:span 12}
-.db-card{flex:1;min-width:0;margin:0;border:1px solid var(--ui-line);border-radius:5px;background:var(--ui-surface);box-shadow:0 4px 4px 0 rgba(219,219,219,.25);display:flex;flex-direction:column;padding:14px 16px}
-[data-bs-theme="dark"] .db-card{box-shadow:none}
-.db-ch{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:4px}
-.db-ch h2{display:flex;align-items:center;gap:8px;margin:0;font-size:16px;font-weight:700}
-.db-line{width:3px;height:16px;flex:0 0 3px;background:linear-gradient(180deg,#E41F07,#FF5641)}
-.db-sub{margin:0 0 4px;font-size:12px;color:var(--ui-mut)}
-.db-cb{flex:1;min-width:0;padding-top:8px}
-.db-more{border:1px solid var(--ui-line);background:var(--ui-surface);color:var(--ui-ink);border-radius:5px;font-size:12px;padding:4px 10px;white-space:nowrap}
-.db-more:hover{color:var(--primary)}
-.db-none{display:flex;align-items:center;justify-content:center;min-height:120px;height:100%;color:var(--ui-mut)}
-/* C04 */
-.db-kpi{position:relative;overflow:hidden}
-.db-kpi p,.db-tile p{margin:0 0 2px;font-weight:500;color:var(--ui-mut);padding-right:48px}
-.db-tile p{padding-right:0}
-.db-val{font-size:22px;font-weight:700;color:var(--ui-ink);line-height:1.3;margin-bottom:8px;overflow-wrap:anywhere}
-.db-d{display:flex;align-items:center;gap:6px;flex-wrap:wrap;font-size:12px;color:var(--ui-ink)}
-.db-badge{display:inline-flex;align-items:center;gap:3px;border-radius:20px;padding:2px 8px;font-weight:600;font-size:11.5px;background:var(--ui-soft);color:var(--ui-mut)}
-.db-badge.up{background:var(--success-transparent);color:#12800f}
-.db-badge.down{background:var(--danger-transparent);color:#c81a1a}
-[data-bs-theme="dark"] .db-badge.up{color:#4be047}[data-bs-theme="dark"] .db-badge.down{color:#ff7b7b}
-.db-vs{color:var(--ui-mut)}
-.db-ic{position:absolute;top:0;right:0;width:46px;height:46px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;font-size:20px;outline:8px solid var(--ui-page)}
-.db-ic.g1{background:linear-gradient(180deg,#E41F07,#FF5641)}.db-ic.g2{background:linear-gradient(180deg,#3538CD,#575AFF)}
-.db-ic.g3{background:linear-gradient(180deg,#DD2590,#FE57B8)}.db-ic.g4{background:linear-gradient(270deg,rgb(197,148,250),rgb(127,36,227))}
-/* C08, C16 */
-.db-bar,.db-hb{display:grid;grid-template-columns:minmax(84px,130px) 1fr minmax(34px,auto);gap:10px;align-items:center;padding:6px 0;font-size:13px;color:var(--ui-ink)}
-.db-bar-l{display:flex;align-items:center;gap:6px;min-width:0;overflow-wrap:anywhere}
-.db-bar-l i,.db-chips i,.db-leg i,.db-stg i{width:8px;height:8px;border-radius:50%;flex:0 0 8px}
-.db-track{height:8px;background:var(--ui-soft);border-radius:4px;overflow:hidden}
-.db-track i{display:block;height:100%;border-radius:0 4px 4px 0}
-.db-bar-v{text-align:right;font-weight:600}.db-bar-v small{display:block;font-weight:400;color:var(--ui-mut);font-size:11px;white-space:nowrap}
-.db-hb b{text-align:right}
-/* C09 */
-.db-donut{display:block;width:170px;max-width:100%;margin:0 auto 10px}
-.db-dn{font-size:18px;font-weight:700;fill:var(--ui-ink)}.db-dl{font-size:9px;fill:var(--ui-mut)}
-.db-leg span{display:flex;align-items:center;gap:6px;color:var(--ui-ink);font-size:13px}
-.db-leg b{color:var(--ui-ink);font-size:13px}
-.db-leg.list>div{display:flex;justify-content:space-between;gap:8px;padding:6px 0;border-bottom:1px solid var(--ui-line)}
-.db-leg.list>div:last-child{border-bottom:0}
-/* C11 */
-.db-fn{display:grid;grid-template-columns:minmax(100px,130px) 1fr 34px;gap:10px;align-items:center;margin-bottom:4px;color:var(--ui-ink);font-size:13px}
-.db-fn-t{display:flex;justify-content:center;height:34px}
-.db-fn-t i{display:block;height:100%;border-radius:4px}
-.db-fn b{text-align:right}
-/* C13 plot frame */
-.db-chips{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:8px;margin-bottom:10px}
-.db-chips span{display:flex;align-items:center;gap:6px;border:1px solid var(--ui-line);border-radius:5px;padding:3px 8px;font-size:12px;color:var(--ui-ink)}
-.db-plot{display:grid;grid-template-columns:40px 1fr;grid-template-rows:220px auto;column-gap:6px}
-.db-y{display:flex;flex-direction:column;justify-content:space-between;font-size:11px;color:var(--ui-mut);text-align:right;margin:-7px 0}
-.db-area{position:relative;min-width:0;border-bottom:1px solid var(--ui-line);background:repeating-linear-gradient(180deg,var(--ui-line) 0 1px,transparent 1px 25%)}
-.db-area svg,.db-area .db-hov{position:absolute;inset:0;width:100%;height:100%}
-.db-hov{display:flex}.db-hov span{flex:1;min-width:0}.db-hov span:hover,.db-hov span:focus-visible{background:rgba(128,128,128,.1)}
-.db-x{grid-column:2;display:flex;font-size:11px;color:var(--ui-mut);padding-top:4px}
-.db-x span{flex:1;min-width:0;text-align:center;white-space:nowrap;display:flex;justify-content:center}
-.db-foot{display:flex;flex-wrap:wrap;justify-content:space-around;gap:10px;border-top:1px solid var(--ui-line);margin-top:10px;padding-top:10px;text-align:center}
-.db-foot b{display:block;font-size:17px;color:var(--ui-ink)}.db-foot span{font-size:12px;color:var(--ui-mut)}
-/* C15 */
-.db-vb{display:flex;gap:10px;align-items:stretch;height:240px}
-.db-vb>div{flex:1;min-width:0;display:flex;flex-direction:column;align-items:center;gap:4px}
-.db-vb b{font-size:12px;color:var(--ui-ink)}
-.db-vb span{flex:1;width:100%;display:flex;align-items:flex-end;justify-content:center;border-bottom:1px solid var(--ui-line)}
-.db-vb i{display:block;width:60%;max-width:42px;background:#0E9384;border-radius:4px 4px 0 0}
-.db-vb em{font-style:normal;font-size:11.5px;text-align:center;color:var(--ui-mut);overflow-wrap:anywhere;min-height:30px}
-/* C17 */
-.db-rank{display:flex;align-items:center;gap:10px;padding:8px 0;border-bottom:1px solid var(--ui-line);color:var(--ui-ink)}
-.db-rank:last-child{border-bottom:0}
-.db-rank>span:nth-child(2){flex:1;min-width:0}.db-rank b{display:block;font-size:13.5px;overflow-wrap:anywhere}.db-rank small{color:var(--ui-mut)}
-.db-rank strong{white-space:nowrap;font-size:13px}
-.db-av{width:32px;height:32px;flex:0 0 32px;border-radius:50%;background:var(--ui-tint);color:var(--primary);display:inline-flex;align-items:center;justify-content:center;font-size:11.5px;font-weight:700}
-/* C18, C19 */
-.db-col.c8 .db-link{max-width:200px}
-.db-col.c8 .db-t th,.db-col.c8 .db-t td{padding:9px 7px;font-size:12.5px}
-.db-tw{overflow-x:auto;max-width:100%}
-.db-t{width:100%;margin:0}
-.db-t th,.db-t td{padding:9px 10px;white-space:nowrap;text-align:left;font-size:13px;color:var(--ui-ink);background:transparent;border-bottom:1px solid var(--ui-line)}
-.db-t th{background:var(--ui-soft);font-weight:600}
-.db-t .n{text-align:right}
-.db-who{display:inline-flex;align-items:center;gap:8px}
-.db-stg{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--ui-line);border-radius:4px;padding:1px 7px;font-size:12px}
-.db-link{border:0;background:transparent;padding:0;color:var(--ui-ink);font:inherit;text-align:left;font-weight:500;max-width:320px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.db-link:hover{color:var(--primary);text-decoration:underline}
-
-@media (max-width:1099px){.db-col.c3{grid-column:span 6}.db-col.c4,.db-col.c6,.db-col.c8{grid-column:span 12}}
+/* ===== Dashboard > Sales Overview (dbs-). Same components as the real Management dashboard (FMS-20414) ===== */
+.dbs{padding-bottom:8px;min-width:0}
+.dbs h1{font-size:21px;font-weight:700;margin:0;padding:2px 0 10px;border-bottom:1px solid var(--ui-line);color:var(--ui-ink)}
+.dbs-bar{display:flex;flex-wrap:wrap;justify-content:flex-end;align-items:center;gap:10px;margin:12px 0}
+.dbs-date,.dbs-rf{height:38px;display:flex;align-items:center;gap:10px;border:1px solid var(--ui-line);border-radius:6px;background:var(--ui-surface);color:var(--ui-ink);font-size:13.5px;box-shadow:0 1px 2px rgba(0,0,0,.05)}
+.dbs-date{padding:0 16px;font-weight:500}.dbs-rf{width:38px;justify-content:center;color:var(--primary);font-size:18px}
+.dbs-tl{font-size:12.5px;font-weight:600;color:var(--ui-ink);margin-left:6px}
+.dbs-seg{display:flex;height:38px;border:1px solid var(--ui-line);border-radius:6px;overflow:hidden;box-shadow:0 1px 2px rgba(0,0,0,.05)}
+.dbs-seg button{border:0;background:var(--ui-surface);color:var(--ui-ink);font-size:13px;font-weight:600;padding:0 15px}
+.dbs-seg button.on{background:var(--primary);color:#fff}
+.dbs-seg button:disabled{color:var(--ui-mut);opacity:.5;cursor:not-allowed}
+.dbs-note{display:flex;align-items:center;gap:8px;border:1px dashed var(--ui-line);background:var(--ui-surface);border-radius:5px;padding:7px 12px;margin-bottom:10px;font-size:12.5px;color:var(--ui-mut)}
+/* KPI cards */
+.dbs-kpis{display:grid;grid-template-columns:minmax(0,1fr);gap:16px;margin-bottom:20px}
+@media (min-width:560px){.dbs-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:768px){.dbs-kpis{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (min-width:1400px){.dbs-kpis{grid-template-columns:repeat(5,minmax(0,1fr))}}
+.dbs-kpi{position:relative;overflow:hidden;background:var(--ui-surface);border:1px solid var(--ui-line);border-radius:6px;padding:22px 14px 16px 22px;box-shadow:0 2px 6px rgba(0,0,0,.06);min-width:0}
+.dbs-kpi>div:first-of-type{min-width:0}
+.dbs-kpi>div>p:first-child{padding-right:46px;min-height:42px}
+.dbs-flag{position:absolute;top:0;left:0;width:26px;height:54px;fill:#1ABE17}
+.dbs-kpi.down .dbs-flag{fill:var(--danger)}
+.dbs-kpi p{margin:0;font-size:14px;color:var(--ui-mut)}
+.dbs-kpi h2{margin:6px 0 4px;font-size:17px;font-weight:700;color:var(--ui-ink);overflow-wrap:anywhere}
+.dbs-kpi p.dbs-chg{font-size:13px;color:#12800f;display:flex;flex-wrap:wrap;align-items:center;column-gap:5px}
+.dbs-kpi.down p.dbs-chg{color:var(--danger)}
+.dbs-chg span{color:var(--ui-mut)}.dbs-chg svg{width:13px;height:13px;margin-right:-2px}
+.dbs-av{position:absolute;top:20px;right:12px;width:42px;height:42px;border-radius:50%;display:flex;align-items:center;justify-content:center;border:1px solid #1ABE17;background:var(--success-transparent);color:#12800f;font-size:18px}
+.dbs-kpi.down .dbs-av{border-color:var(--danger);background:var(--danger-transparent);color:var(--danger)}
+[data-bs-theme="dark"] .dbs-av{background:transparent}
+.dbs-spin{position:absolute;left:50%;top:50%;width:36px;height:36px;margin:-18px 0 0 -18px;border:3px solid transparent;border-top-color:var(--primary);border-right-color:var(--primary);border-bottom-color:var(--primary);border-radius:50%;animation:sp .8s linear infinite;pointer-events:none;z-index:2}
+.dbs-over{position:absolute;inset:0;z-index:20;background:rgba(40,40,40,.35);display:flex;justify-content:center;align-items:flex-start;padding-top:220px}
+.dbs-over img{width:112px;height:auto;position:sticky;top:40vh}
+/* widgets */
+.dbs-wrap{position:relative}
+.dbs-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:14px}
+@media (min-width:992px){.dbs-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.dbs-w.full{grid-column:1/-1}}
+.dbs-w{position:relative;display:flex;flex-direction:column;min-width:0;height:420px;background:var(--ui-surface);border:1px solid var(--ui-line);border-radius:6px;overflow:hidden;box-shadow:0 2px 6px rgba(0,0,0,.05)}
+.dbs-w.full{height:auto;min-height:260px}
+.dbs-wh{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:56px;padding:6px 14px 6px 22px;background:var(--primary);color:#fff;flex:0 0 auto}
+.dbs-wh h3{margin:0;font-size:14px;font-weight:600;color:#fff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.dbs-acts{display:flex;align-items:center;gap:6px;flex:0 0 auto}
+.dbs-wh button{border:0;background:transparent;color:#fff;width:38px;height:38px;border-radius:50%;display:flex;align-items:center;justify-content:center;padding:0}
+.dbs-wh button:hover,.dbs-wh button.on{background:rgba(255,255,255,.18)}
+.dbs-wh button svg{width:24px;height:24px;fill:currentColor}
+.dbs-wh .dbs-kebab{display:none}
+@media (max-width:1199px){.dbs-vbtns{display:none}.dbs-wh .dbs-kebab{display:flex}}
+.dbs-wb{flex:1;min-height:0;display:flex;flex-direction:column;position:relative}
+.dbs-chart{flex:1;min-height:0;min-width:0;display:flex;flex-direction:column;padding:12px 14px;overflow:hidden}
+.dbs-chart svg{display:block;overflow:visible;flex:0 0 auto}
+.dbs-chart text{font-size:11px;fill:var(--ui-mut)}.dbs-chart text.v{fill:var(--ui-ink);font-size:10.5px}
+.dbs-chart .hit{fill:transparent}.dbs-chart .hit:hover{fill:rgba(128,128,128,.08)}
+.dbs-pie{flex:1;min-height:0;display:flex;align-items:center;justify-content:space-around;gap:14px}
+.dbs-pie.stack{flex-direction:column;justify-content:center}
+.dbs-pie path:hover,.dbs-pie circle:hover{opacity:.85}
+.dbs-leg{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 22px;padding-top:6px;overflow:auto;flex:0 0 auto;max-height:84px}
+.dbs-pie .dbs-leg{flex-direction:column;flex-wrap:nowrap;justify-content:flex-start;gap:14px;max-height:100%;min-width:0;max-width:100%}
+.dbs-pie.many:not(.stack) .dbs-leg{gap:5px}.dbs-pie.many:not(.stack) .dbs-leg i{height:12px}
+.dbs-pie.stack .dbs-leg{flex-direction:row;flex-wrap:wrap;justify-content:center;gap:6px 14px;max-height:150px}
+.dbs-leg span{display:flex;align-items:center;gap:7px;font-size:12px;color:var(--ui-ink);overflow-wrap:anywhere}
+.dbs-leg i{width:30px;height:15px;border-radius:5px;flex:0 0 30px}
+.dbs-none{flex:1;display:flex;align-items:center;justify-content:center;min-height:90px;font-weight:700;color:var(--primary);font-size:14px}
+.dbs-tw{flex:1;min-height:0;overflow:auto;margin:6px 6px 0;border:1px solid var(--ui-line)}
+.dbs-t{width:100%;border-collapse:collapse;margin:0}
+.dbs-t th,.dbs-t td{padding:11px 14px;font-size:13px;text-align:left;white-space:nowrap;border-bottom:1px solid var(--ui-line);color:var(--ui-ink)}
+.dbs-t th{background:var(--ui-soft);font-weight:700;position:sticky;top:0}
+.dbs-t .n{text-align:right}
+.dbs-t tfoot td{font-weight:700;background:var(--ui-soft)}
+.dbs-t td.none{text-align:center;font-weight:700;color:var(--primary);padding:22px}
+.dbs-pg{display:flex;flex-wrap:wrap;justify-content:flex-end;align-items:center;gap:10px 22px;padding:10px 14px;font-size:12.5px;color:var(--ui-mut);flex:0 0 auto}
+.dbs-pg label{display:flex;align-items:center;gap:10px;margin:0}
+.dbs-pg select{height:40px;min-width:92px;border:1px solid var(--ui-line);border-radius:5px;background:var(--ui-surface);color:var(--ui-ink);padding:0 12px}
+.dbs-pg button{width:38px;height:38px;border-radius:50%;border:1px solid var(--ui-ink);background:transparent;color:var(--ui-ink);font-size:18px;line-height:1}
+.dbs-pg button:disabled{opacity:.35}
+/* header popups */
+.dbs-menu{background:var(--ui-surface);border:1px solid var(--ui-line);border-radius:6px;box-shadow:0 8px 24px rgba(20,30,60,.18);width:220px;padding:6px 0}
+.dbs-menu button{display:flex;justify-content:space-between;align-items:center;gap:10px;width:100%;border:0;background:transparent;text-align:left;padding:9px 16px;font-size:13.5px;color:var(--ui-ink)}
+.dbs-menu button small{color:var(--ui-mut);font-size:12px}
+.dbs-menu button.on,.dbs-menu button:hover{background:var(--ui-soft)}
+.dbs-cal{width:min(496px,calc(100vw - 16px));max-height:calc(100vh - 140px);overflow:auto;background:var(--ui-surface);border:1px solid var(--ui-line);border-radius:6px;box-shadow:0 8px 24px rgba(20,30,60,.2);padding:14px 16px;color:var(--ui-ink)}
+.dbs-cn{display:flex;align-items:center;justify-content:space-between;background:var(--ui-soft);border-radius:4px;padding:5px 4px}
+.dbs-cn button{border:0;background:transparent;color:#0d6efd;font-size:24px;line-height:1;padding:0 12px}
+.dbs-cn select{height:30px;border:1px solid var(--ui-line);border-radius:4px;background:var(--ui-surface);color:var(--ui-ink);padding:0 8px;font-size:13px;width:112px;margin:0 2px}
+.dbs-ms{display:flex;flex-wrap:wrap;gap:16px}
+.dbs-m{flex:1 1 210px;min-width:0}.dbs-m h4{text-align:center;font-size:13px;font-weight:700;margin:12px 0 10px}
+.dbs-dg{display:grid;grid-template-columns:repeat(7,1fr)}
+.dbs-dg b{text-align:center;font-weight:500;font-style:italic;font-size:12px;color:#0aa2c0;background:var(--ui-soft);padding:6px 0;margin-bottom:3px}
+.dbs-dg button{height:32px;border:0;background:transparent;color:var(--ui-ink);font-size:12px;font-weight:600;padding:0}
+.dbs-dg button.out{color:var(--ui-mut);opacity:.7}
+.dbs-dg button.in{background:#ccc;color:#1F2020}
+.dbs-dg button.sel{background:var(--primary);color:#fff;border-radius:4px;opacity:1}
+.dbs-cf{display:flex;align-items:center;justify-content:flex-end;flex-wrap:wrap;gap:8px;border-top:1px solid var(--ui-line);margin-top:10px;padding-top:12px;font-size:12px}
+.dbs-cf button{height:34px;border:0;border-radius:5px;padding:0 16px;background:var(--ui-soft);color:var(--ui-ink);font-size:12.5px;font-weight:600}
+.dbs-cf button.p{background:var(--primary);color:#fff}
+#toast .toast.dbi{background:#2F80ED;color:#fff}
+#toast .toast.dbi>i,#toast .toast.dbi button{color:#fff}
 @media (max-width:599px){
- .db-col.c3,.db-col.c4{grid-column:span 12}
- .db-filters{margin-left:0;width:100%}.db-filters .bfw{width:100%}
- .db-filters button,.db-user{min-height:40px}.db-more{min-height:40px}.db-link{min-height:40px}
- .db-x span{font-size:10px}.db-plot{grid-template-columns:34px 1fr}
+ .dbs-bar{justify-content:flex-start}.dbs-tl{margin-left:0}
+ .dbs-date,.dbs-rf{height:40px}.dbs-seg{height:42px}.dbs-wh{padding-left:14px}.dbs-wh button{width:40px;height:40px}
 }
 </style>
 </head>
@@ -2039,7 +2037,7 @@ function spSaveSet(){try{localStorage.setItem('fos.ui2.set',JSON.stringify(SPSET
 function spSaveNow(){if(typeof S=='undefined'||!S||!S.data)return;try{localStorage.setItem('fos.ui2.data',JSON.stringify(S.data));localStorage.setItem('fos.ui2.ver',String(SP_VER))}catch(e){}spSaveSet()}
 function spSaveSoon(){clearTimeout(spSaveSoon.t);spSaveSoon.t=setTimeout(spSaveNow,30)}
 /* schema version of the saved data ("fos.ui2.ver"). 2 = Estimated Profit saved as the number eprofit. 4 = list Quotations (S.data.quotations), user Branch (SPSET.ub). */
-const SP_VER=9; // 9 = new collection S.data.emailTemplates (Sales > Settings > Email Template). 8 = browsers holding older saved records are reloaded with the CRM TEST DATA records (blank flag cleared). 7 = stage lists reseeded. // 6 = Sales > Settings stage store "fos.ui2.stg" (own key, not in S.data). 7 = stage lists reseeded from the settings screenshots, records remapped (stgRemap), Activity Reminder defaults in the store
+const SP_VER=10; // 10 = dashboard demo records keyed by S.data.dbDemo; SPSET.db is {view,rates,demo} (FMS-20414). 9 = new collection S.data.emailTemplates (Sales > Settings > Email Template). 8 = browsers holding older saved records are reloaded with the CRM TEST DATA records (blank flag cleared). 7 = stage lists reseeded. // 6 = Sales > Settings stage store "fos.ui2.stg" (own key, not in S.data). 7 = stage lists reseeded from the settings screenshots, records remapped (stgRemap), Activity Reminder defaults in the store
 function spMigrate(d){
  let v=1;try{v=+localStorage.getItem('fos.ui2.ver')||1}catch(e){}
  try{
@@ -6385,37 +6383,33 @@ appHTML=function(){
  const h=uiAppBase(),t=S.screen=='leadD'?['Leads','View Lead']:S.screen=='oppD'?['Opportunities','View Opportunity']:null;
  return t?h.replace(new RegExp('>(\\s*)'+t[0]+'(\\s*)</(h1|h2|span|div|b)>'),'>$1'+t[1]+'$2</$3>'):h;
 };
-/* ============ Dashboard > Sales Overview and Sales Person Overview (two options directly under Dashboard). Names start with db / DB ============
-   Rules: DASHBOARD/SALES_CRM_DASHBOARD_FINDINGS.md. Components C01-C19 of the CRMS template; colours from CRMS KITS/html/dashboards.
-   No stage or status is read as Won, Lost, Open, Completed or Overdue. */
-const DB_SCR={dashMgmt:{t:'Sales Overview',p:'m'},dashExec:{t:'Sales Person Overview',p:'e'}};
-const DB_C=['#2EAD5F','#3B82F6','#F59E0B','#8B0A8B','#E41F07','#0E9384'],DB_NS='#9CA3AF';
+/* ============ Dashboard > Sales Overview (FMS-20414). Names start with db / DB ============
+   One screen, same components as the Management dashboard. Only the logged-in branch (S.lb). Nothing on the screen is saved. */
+const DB_SCR={dashSales:{t:'Sales Overview'}};
 /* prototype-only sample values, used only where the prototype holds none. Units of GBP for 1 unit of the currency. Not real rates. */
 const DB_FX={GBP:1,USD:.79,EUR:.86,AED:.215,SAR:.21,INR:.0094,BDT:.0066,PKR:.0028,CHF:.89,JPY:.0052,CNY:.11};
-SPSET.db=Object.assign({m:true,e:true,rates:true},SPSET.db&&typeof SPSET.db=='object'?SPSET.db:{});
-const DB={trend:{dashMgmt:'mm',dashExec:'mm'},user:null,miss:0};
-
-NAVT[0][2].push(["Sales Overview",'chart-bar',0,'dashMgmt'],["Sales Person Overview",'chart-line',0,'dashExec']);
-const dbSbBase=sbRows;
-sbRows=function(list,lv,path){return dbSbBase(list.filter(n=>!(DB_SCR[n[3]]&&!SPSET.db[DB_SCR[n[3]].p])),lv,path)};
-
-function dbEnsure(){['dashMgmt','dashExec'].forEach(k=>{if(!S.L[k]){const [a,b]=presetRange('month');S.L[k]={sel:[S.lb],rng:{k:'month',a,b},page:1,q:'',cf:{}};DB.user=null}})}
-const dbGoBase=go;
-go=function(k){
- if(DB_SCR[k]){if(!SPSET.db[DB_SCR[k].p]){toast(MSG_PERM,'r');return}NAV.open['0']=true;dbEnsure()}
- dbGoBase(k)};
-const dbResetBase=resetLists;
-resetLists=function(){dbResetBase();delete S.L.dashMgmt;delete S.L.dashExec;DB.user=null};
-const dbBranchBase=branchChanged;
-branchChanged=function(key){if(DB_SCR[key]){setLoading();return}dbBranchBase(key)};
-const dbAppBase=appHTML;
-appHTML=function(){
- const sc=DB_SCR[S.screen];if(!sc)return dbAppBase();
- if(!SPSET.db[sc.p])return `<div class="ph"><h1>${sc.t}</h1></div><div class="card"><div class="card-body">${MSG_PERM}</div></div>`;
- dbEnsure();return S.screen=='dashMgmt'?dbMgmtHTML():dbExecHTML();
-};
+const DB_NOVIEW='Sorry, you do not have permission to view the resource. We taking you back to landing page.';
+/* stored switches: the old key m (view permission) is carried over to view; the old key e is dropped */
+SPSET.db=(old=>{const o=old&&typeof old=='object'?old:{};const n={view:o.view!==undefined?o.view!==false:o.m!==false,rates:o.rates!==false,demo:o.demo!==false};return n})(SPSET.db);
+const DB_PRE=[['month','This Month','As of this month'],['today','This Month','As of today'],['last','Last Month'],['two','This Two Months'],['quarter','This Quarter'],['lquarter','Last Quarter']];
+const DB_TITLE={time:'Estimated Revenue and Estimated Profit over Time',lcc:'Leads Created vs Converted',src:'Leads by Source',lbp:'Leads Owned by Sales Person',obp:'Opportunities Owned by Sales Person',rbp:'Estimated Revenue and Estimated Profit by Sales Person',party:'Top 5 Parties by Estimated Revenue',lane:'Top 5 Trade Lanes',perf:'Sales Person Performance'};
+const DB_CARDS=['c0','c1','c3','c4','c5'],DB_ALL=[...DB_CARDS,...Object.keys(DB_TITLE)];
+const DB_VIEWS=[['pie','Pie Chart','M11 2v20c-5.07-.5-9-4.79-9-10s3.93-9.5 9-10zm2.03 0v8.99H22c-.47-4.74-4.24-8.52-8.97-8.99zm0 11.01V22c4.74-.47 8.5-4.25 8.97-8.99h-8.97z'],
+ ['bar','Bar Chart','M5 9.2h3V19H5zM10.6 5h2.8v14h-2.8zm5.6 8H19v6h-2.8z'],
+ ['line','Line Chart','m3.5 18.49 6-6.01 4 4L22 6.92l-1.41-1.41-7.09 7.97-4-4L2 16.99z'],
+ ['table','View as Table','M10 10.02h5V21h-5zM17 21h3c1.1 0 2-.9 2-2v-9h-5v11zm3-18H5c-1.1 0-2 .9-2 2v3h19V5c0-1.1-.9-2-2-2zM3 19c0 1.1.9 2 2 2h3V10H3v9z']];
+let DB=null,dbTimers=[];
+/* defaults on every open: range, M/M, each widget's view and paging */
+function dbDefaults(){
+ const [a,b]=dbRange('month');
+ DB={rng:{k:'month',a,b},mode:'mm',view:{time:'line',lcc:'line',src:'pie',lbp:'pie',obp:'pie',rbp:'bar',party:'bar',lane:'bar',perf:'table'},pg:{},size:{},pend:new Set(),over:false,spec:{},br:S.lb};
+}
 
 /* ---------- dates and periods ---------- */
+function dbRange(k){
+ const t=pd(spToday()),y=t.getFullYear(),m=t.getMonth(),q=Math.floor(m/3)*3,R=(a,b)=>[ymd(a),ymd(b)];
+ return k=='month'?R(new Date(y,m,1),new Date(y,m+1,0)):k=='today'?R(new Date(y,m,1),t):k=='last'?R(new Date(y,m-1,1),new Date(y,m,0)):k=='two'?R(new Date(y,m-1,1),new Date(y,m+1,0)):k=='quarter'?R(new Date(y,q,1),new Date(y,q+3,0)):R(new Date(y,q-3,1),new Date(y,q,0));
+}
 const dbIn=(d,r)=>!!d&&d>=r.a&&d<=r.b;
 function dbShift(iso,months){
  const d=pd(iso),end=new Date(d.getFullYear(),d.getMonth()+1,0).getDate()==d.getDate();
@@ -6423,6 +6417,7 @@ function dbShift(iso,months){
  return ymd(new Date(y,m,end?last:Math.min(d.getDate(),last)));
 }
 const dbPrev=(r,mode)=>({a:dbShift(r.a,mode=='yy'?12:1),b:dbShift(r.b,mode=='yy'?12:1)});
+const dbMulti=r=>r.a.slice(0,7)!=r.b.slice(0,7);
 const dbShort=iso=>`${+iso.slice(8)} ${MON3[+iso.slice(5,7)-1]}`;
 function dbBuckets(r){
  const days=Math.round((pd(r.b)-pd(r.a))/864e5)+1,out=[];
@@ -6437,343 +6432,419 @@ function dbBuckets(r){
  return out;
 }
 
-/* ---------- records ---------- */
+/* ---------- records and money ---------- */
 const dbCreated=r=>r.createdDate||r.d||(r.startInstant?actDay(r):'');
+/* the conversion instant is stored in UTC; its day is taken in the browser's time zone */
 function dbConvDay(l){
  if((l.convStatus||'Pending')!='Converted')return null;
- return l.convertedAt?dayKey(l.convertedAt,activeZoneId()):l.md||null;
+ return l.convertedAt?dayKey(l.convertedAt,devId()):l.md||null;
 }
-function dbAmt(o,kind,bc,br){
- const v=kind=='profit'?spProfitOf(o):spRevOf(o);
- if(v==null)return null;
- if(o.cur==bc)return v;
+/* latest rate to the Branch Currency: the branch's rate tables first, then the sample values (switch). null = no rate */
+function dbRate(cur,bc,br){
+ if(cur==bc)return 1;
  const c=spCfg(br),tb=c.ext?c.xt:c.tab;let best=null;
- if(c.bc==bc)tb.forEach(r=>{if(r.cur==o.cur&&(!best||r.stored>=best.stored))best=r});
- if(best)return v*best.rate;
- if(SPSET.db.rates&&DB_FX[o.cur]&&DB_FX[bc]){DB.rateSample=true;return v*DB_FX[o.cur]/DB_FX[bc]}
- DB.miss++;return null;
+ if(c.bc==bc)tb.forEach(r=>{if(r.cur==cur&&(!best||r.stored>=best.stored))best=r});
+ if(best)return best.rate;
+ if(SPSET.db.rates&&DB_FX[cur]&&DB_FX[bc])return DB_FX[cur]/DB_FX[bc];
+ return null;
+}
+/* each amount is converted and rounded to whole units, so points, slices, rows and cards add up exactly. Blank stays null, never 0 */
+function dbOpp(o,bc,br){
+ const k=dbRate(o.cur,bc,br),r=spRevOf(o),p=spProfitOf(o);
+ return {o,rev:r==null||k==null?null:Math.round(r*k),pro:p==null||k==null?null:Math.round(p*k)};
 }
 const dbSum=a=>a.reduce((x,y)=>x+(y||0),0);
-const dbInqN=o=>(o.inquiries||[]).filter(x=>!x.deleted).length+(S.data.inquiries||[]).filter(x=>!x.deleted&&x.oppId&&x.oppId==o.id&&!(o.inquiries||[]).some(y=>y.no==x.no)).length;
-const dbQuoN=o=>(o.quotations||[]).filter(x=>!x.deleted).length+(S.data.quotations||[]).filter(x=>!x.deleted&&x.oppId&&x.oppId==o.id&&!(o.quotations||[]).some(y=>y.no==x.no)).length;
-const dbPct=(a,b)=>b?Math.round(a/b*100):null;
-const dbMoney=(v,cur)=>v==null?'—':`${cur} ${nf(Math.round(v),0)}`;
-const dbCompact=v=>{const a=Math.abs(v);return a>=1e9?(v/1e9).toFixed(1)+'B':a>=1e6?(v/1e6).toFixed(1)+'M':a>=1e3?Math.round(v/1e3)+'K':String(Math.round(v))};
-function dbGroup(list,keyFn){const m=new Map();list.forEach(x=>{const k=keyFn(x)||'Not Set';if(!m.has(k))m.set(k,[]);m.get(k).push(x)});return m}
-/* configured stages or statuses, in order; zero rows for Active ones; Inactive only if used; anything else under Not Set */
-function dbStageRows(tab,list,field){
- const cfg=[...stgRows(tab)].sort((a,b)=>a.order-b.order),names=new Set(cfg.map(r=>r.name));
- const rows=cfg.map(r=>({n:r.name,c:r.color,items:list.filter(x=>x[field]==r.name),active:r.status=='Active'})).filter(r=>r.active||r.items.length);
- const rest=list.filter(x=>!names.has(x[field]));
- if(rest.length)rows.push({n:'Not Set',c:DB_NS,items:rest});
- return rows;
+const dbSym=c=>{try{return new Intl.NumberFormat('en',{style:'currency',currency:c,currencyDisplay:'narrowSymbol'}).formatToParts(0).find(p=>p.type=='currency').value}catch(e){return c}};
+const dbMoney=v=>`${dbSym(spCfg().bc)} ${Math.round(v)}`;
+function dbGroup(list,keyFn){const m=new Map();list.forEach(x=>{const k=keyFn(x);if(!m.has(k))m.set(k,[]);m.get(k).push(x)});return m}
+function dbData(r){
+ const br=S.lb,bc=spCfg(br).bc,today=spToday();
+ const leads=S.data.leads.filter(l=>l.branch==br&&l.createdAsLead!==false),opps=S.data.opps.filter(o=>o.branch==br).map(o=>dbOpp(o,bc,br));
+ return {bc,today,leads:leads.filter(l=>dbIn(dbCreated(l),r)),conv:leads.filter(l=>dbIn(dbConvDay(l),r)),
+  opps:opps.filter(x=>dbIn(dbCreated(x.o),r)),closing:opps.filter(x=>dbIn(x.o.closure,r))};
+}
+/* converted at any time up to today */
+const dbEver=(l,today)=>{const d=dbConvDay(l);return !!d&&d<=today};
+const dbPerson=x=>x.owner||'Not Set';
+const dbByCount=(a,b)=>b[1].length-a[1].length||String(a[0]).localeCompare(String(b[0]));
+/* every value with at least one record in the range, highest count first */
+const dbCounts=(list,keyFn)=>[...dbGroup(list,keyFn)].sort(dbByCount).map(g=>({n:g[0],v:g[1].length}));
+function dbParties(D){
+ return [...dbGroup(D.opps,x=>x.o.party||'')].filter(g=>g[0]).map(([n,l])=>({n,count:l.length,v:dbSum(l.map(x=>x.rev))})).filter(x=>x.v>0).sort((a,b)=>b.v-a.v||a.n.localeCompare(b.n)).slice(0,5);
+}
+const dbMode=o=>/^Air/.test(o.svc||'')?'Air':/^Sea/.test(o.svc||'')?'Sea':/^Inland/.test(o.svc||'')?'Inland':'';
+function dbLanes(D){
+ return [...dbGroup(D.opps.filter(x=>x.o.lane),x=>x.o.lane+(dbMode(x.o)?` (${dbMode(x.o)})`:''))].sort(dbByCount).slice(0,5).map(([n,l])=>({n,v:l.length}));
+}
+function dbByOwnerMoney(D){
+ return [...dbGroup(D.opps,x=>dbPerson(x.o))].filter(g=>g[1].some(x=>x.rev!=null))
+  .map(([n,l])=>({n,rev:dbSum(l.map(x=>x.rev)),pro:dbSum(l.map(x=>x.pro))})).sort((a,b)=>b.rev-a.rev||a.n.localeCompare(b.n)).slice(0,10);
+}
+function dbPerf(D){
+ const names=new Set([...D.leads.map(dbPerson),...D.opps.map(x=>dbPerson(x.o)),...D.closing.map(x=>dbPerson(x.o))]);
+ const row=(n,ls,os,cl)=>{const cv=ls.filter(l=>dbEver(l,D.today)).length;return {n,leads:ls.length,opps:os.length,rev:dbSum(os.map(x=>x.rev)),pro:dbSum(os.map(x=>x.pro)),close:cl.length,conv:cv}};
+ const rows=[...names].map(n=>row(n,D.leads.filter(l=>dbPerson(l)==n),D.opps.filter(x=>dbPerson(x.o)==n),D.closing.filter(x=>dbPerson(x.o)==n))).sort((a,b)=>b.rev-a.rev||a.n.localeCompare(b.n));
+ const total={n:'Total'};['leads','opps','rev','pro','close','conv'].forEach(k=>total[k]=dbSum(rows.map(r=>r[k])));
+ return {rows,total};
 }
 
-/* ---------- components ---------- */
-const dbNone='<div class="db-none">No data</div>';
-const dbCard=(col,title,body,right,sub)=>`<section class="db-col ${col}"><div class="card db-card"><div class="db-ch"><h2><span class="db-line"></span>${title}</h2>${right||''}</div>${sub?`<p class="db-sub">${sub}</p>`:''}<div class="db-cb">${body}</div></div></section>`;
-const dbMore=(k,label)=>`<button type="button" class="db-more" onclick="go('${k}')">${label||'View All'}</button>`;
-function dbDelta(cur,prev,mode,isRate){
- const vs=mode=='yy'?'last year':'last month';
- if(cur==null)return `<span class="db-badge flat">—</span><span class="db-vs">No data</span>`;
- if(!prev){return `<span class="db-badge flat">${cur?'New':'—'}</span><span class="db-vs">0 ${vs}</span>`}
- const p=isRate?cur-prev:(cur-prev)/Math.abs(prev)*100,cls=p>0?'up':p<0?'down':'flat';
- return `<span class="db-badge ${cls}">${p?ti(p<0?'trending-down':'trending-up'):''}${p>0?'+':''}${p.toFixed(1)}${isRate?' pts':'%'}</span><span class="db-vs">vs ${vs}</span>`;
+/* ---------- header ---------- */
+function dbHeader(){
+ const r=DB.rng,multi=dbMulti(r);
+ const seg=(v,l,off)=>`<button type="button" class="${DB.mode==v?'on':''}" aria-pressed="${DB.mode==v}" ${off?'disabled':''} onclick="dbSetMode('${v}')">${l}</button>`;
+ return `<h1>Sales Overview</h1><div class="dbs-bar">
+  <button type="button" class="dbs-date" aria-label="Date Range" aria-haspopup="true" onclick="dbRangeMenu(event)">${ti('calendar')}<span>${uiRng(r.a)} - ${uiRng(r.b)}</span></button>
+  <span class="dbs-tl">Trend Analysis</span><div class="dbs-seg" role="group" aria-label="Trend Analysis">${seg('mm','M/M',multi)}${seg('yy','Y/Y')}</div>
+  <button type="button" class="dbs-rf" aria-label="Refresh" title="Refresh" onclick="dbRefresh()">${ti('refresh')}</button></div>`;
 }
-/* C04 */
-const dbKpi=(label,value,icon,grad,delta,prevTxt)=>`<section class="db-col c3"><div class="card db-card db-kpi"><p>${label}</p><div class="db-val">${value}</div><div class="db-d" data-vt="Previous period: ${esc(prevTxt)}">${delta}</div><span class="db-ic ${grad}">${ti(icon)}</span></div></section>`;
-/* C05 (without sparkline) */
-const dbTile=(label,value,delta)=>`<section class="db-col c4"><div class="card db-card db-tile"><p>${label}</p><div class="db-val">${value}</div><div class="db-d">${delta}</div></div></section>`;
-/* C08 */
-function dbBars(rows,tip){
- const mx=Math.max(1,...rows.map(r=>r.items.length));
- if(!rows.some(r=>r.items.length))return dbNone;
- return rows.map(r=>`<div class="db-bar" data-vt="${esc(r.n+': '+tip(r))}"><span class="db-bar-l"><i style="background:${r.c}"></i>${esc(r.n)}</span><span class="db-track"><i style="width:${r.items.length/mx*100}%;background:${r.c}"></i></span><span class="db-bar-v">${r.items.length}${r.extra?`<small>${r.extra}</small>`:''}</span></div>`).join('');
+function dbRangeMenu(e){
+ showPop(e,`<div class="dbs-menu" onclick="event.stopPropagation()">${DB_PRE.map(([k,t,s])=>`<button type="button" class="${DB.rng.k==k?'on':''}" onclick="dbSetPreset('${k}')"><span>${t}</span>${s?`<small>${s}</small>`:''}</button>`).join('')}<button type="button" class="${DB.rng.k=='custom'?'on':''}" onclick="dbCustom()">Custom Range</button></div>`,220);
 }
-/* C09 */
-function dbDonut(items){
- const tot=dbSum(items.map(x=>x.v));if(!tot)return dbNone;
- let at=0;const R=42,C=2*Math.PI*R;
- const seg=items.filter(x=>x.v).map(x=>{const len=x.v/tot*C,h=`<circle r="${R}" cx="60" cy="60" fill="none" stroke="${x.c}" stroke-width="20" stroke-dasharray="${Math.max(0,len-(x.v<tot?2:0))} ${C}" stroke-dashoffset="${-at}" data-vt="${esc(`${x.n}: ${x.v} (${Math.round(x.v/tot*100)}%)`)}"></circle>`;at+=len;return h}).join('');
- const svg=`<svg class="db-donut" viewBox="0 0 120 120" role="img" aria-label="${esc(items.map(x=>x.n+' '+x.v).join(', '))}"><g transform="rotate(-90 60 60)">${seg}</g><text x="60" y="59" text-anchor="middle" class="db-dn">${tot}</text><text x="60" y="72" text-anchor="middle" class="db-dl">Total</text></svg>`;
- const leg=items.map(x=>`<div><span><i style="background:${x.c}"></i>${esc(x.n)}</span><b>${x.v}</b></div>`).join('');
- return `${svg}<div class="db-leg list">${leg}</div>`;
+const dbClosePop=()=>{S.pop=null;renderPop()};
+function dbSetRange(k,a,b){DB.rng={k,a,b};if(dbMulti(DB.rng))DB.mode='yy';DB.pg={};dbClosePop();dbReload()}
+function dbSetPreset(k){const [a,b]=dbRange(k);dbSetRange(k,a,b)}
+function dbSetMode(v){if(DB.mode==v||(v=='mm'&&dbMulti(DB.rng)))return;DB.mode=v;dbReload(DB_CARDS)}
+function dbRefresh(){dbClosePop();const keep=DB.view;dbDefaults();DB.view=keep;dbReload()}
+/* Custom Range: two months, month and year lists, arrows, Cancel and Apply (as on the Management screen) */
+function dbCustom(){
+ const a=pd(DB.rng.a);DB.cal={a:DB.rng.a,b:DB.rng.b,vm:a.getMonth(),vy:a.getFullYear()};
+ const w=Math.min(496,innerWidth-16);S.pop.x=Math.max(8,S.pop.r-w);dbCalDraw();
 }
-/* C11 */
-function dbFunnel(steps){
- const mx=steps[0].v;if(!mx)return dbNone;
- return steps.map((s,i)=>{const w=Math.max(s.v/mx*100,2);return `<div class="db-fn" data-vt="${esc(`${s.n}: ${s.v} (${Math.round(s.v/mx*100)}% of leads)`)}"><span class="db-fn-l">${s.n}</span><span class="db-fn-t"><i style="width:${w}%;background:${DB_C[i%4]}"></i></span><b>${s.v}</b></div>`}).join('');
+function dbCalMonth(y,m,lead,trail){
+ const c=DB.cal,first=new Date(y,m,1).getDay(),dim=new Date(y,m+1,0).getDate(),n=Math.ceil((first+dim)/7)*7;
+ let h=`<div class="dbs-m"><h4>${MON3[m]} ${y}</h4><div class="dbs-dg">${['Su','Mo','Tu','We','Th','Fr','Sa'].map(x=>`<b>${x}</b>`).join('')}`;
+ for(let i=0;i<n;i++){
+  const d=new Date(y,m,1-first+i),s=ymd(d),out=d.getMonth()!=m;
+  if(out&&!(i<first?lead:trail)){h+='<span></span>';continue}
+  const cls=out?'out':s==c.a||s==c.b?'sel':c.b&&s>c.a&&s<c.b?'in':'';
+  h+=`<button type="button" class="${cls}" data-d="${s}" aria-label="${uiRng(s)}" onclick="dbCalPick('${s}')">${d.getDate()}</button>`;
+ }
+ return h+'</div></div>';
 }
-/* shared plot frame: one y axis, gridlines, x labels */
-function dbFrame(mx,labels,inner,hover){
- const ticks=[1,.75,.5,.25,0].map(f=>`<span>${Math.round(mx*f)}</span>`).join('');
- const step=Math.max(1,Math.ceil(labels.length/8));
- return `<div class="db-plot"><div class="db-y">${ticks}</div><div class="db-area">${inner}<div class="db-hov">${hover.map(h=>`<span data-vt="${esc(h)}" tabindex="0"></span>`).join('')}</div></div><div class="db-x">${labels.map((l,i)=>`<span>${i%step?'':l}</span>`).join('')}</div></div>`;
+function dbCalDraw(){
+ const c=DB.cal,nx=new Date(c.vy,c.vm+1,1),us=s=>s?`${+s.slice(5,7)}/${+s.slice(8)}/${s.slice(0,4)}`:'';
+ const yrs=[];for(let y=2016;y<=2036;y++)yrs.push(y);
+ S.pop.html=`<div class="dbs-cal" onclick="event.stopPropagation()">
+  <div class="dbs-cn"><button type="button" aria-label="Previous month" title="Previous month" onclick="dbCalNav(-1)">‹</button>
+   <span><select aria-label="Select month" onchange="dbCalSet('vm',this.value)">${MON3.map((n,i)=>`<option value="${i}" ${i==c.vm?'selected':''}>${n}</option>`).join('')}</select><select aria-label="Select year" onchange="dbCalSet('vy',this.value)">${yrs.map(y=>`<option ${y==c.vy?'selected':''}>${y}</option>`).join('')}</select></span>
+   <button type="button" aria-label="Next month" title="Next month" onclick="dbCalNav(1)">›</button></div>
+  <div class="dbs-ms">${dbCalMonth(c.vy,c.vm,true,false)}${dbCalMonth(nx.getFullYear(),nx.getMonth(),false,true)}</div>
+  <div class="dbs-cf"><span>${us(c.a)}${c.b?' - '+us(c.b):''}</span><button type="button" onclick="dbClosePop()">Cancel</button><button type="button" class="p" onclick="dbCalApply()">Apply</button></div></div>`;
+ renderPop();
 }
-const dbNice=v=>Math.max(4,Math.ceil(v/4)*4);
-const dbLegend=series=>`<div class="db-chips">${series.map(s=>`<span><i style="background:${s.c}"></i>${s.n}</span>`).join('')}</div>`;
-const dbXY=(v,i,n,mx)=>[(i+.5)/n*100,100-v/mx*100];
-/* C13 */
-function dbLines(labels,series){
- const n=labels.length;if(!n||!series.some(s=>s.v.some(Boolean)))return dbNone;
- const mx=dbNice(Math.max(...series.flatMap(s=>s.v)));
- const paths=series.map((s,k)=>{const p=s.v.map((v,i)=>dbXY(v,i,n,mx).join(',')).join(' ');return `${k==0?`<polygon points="${dbXY(0,0,n,mx)[0]},100 ${p} ${dbXY(0,n-1,n,mx)[0]},100" fill="${s.c}" opacity=".1"/>`:''}<polyline points="${p}" fill="none" stroke="${s.c}" stroke-width="2" vector-effect="non-scaling-stroke" ${k%2?'stroke-dasharray="6 4"':''}/>`}).join('');
- const svg=`<svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">${paths}</svg>`;
- return dbLegend(series)+dbFrame(mx,labels,svg,labels.map((l,i)=>l+'\n'+series.map(s=>`${s.n}: ${s.v[i]}`).join('\n')))
-  +`<div class="db-foot">${series.map(s=>`<div><b>${dbSum(s.v)}</b><span>${s.n}</span></div>`).join('')}</div>`;
-}
-/* C15 */
-function dbVBars(rows,cur){
- if(!rows.length)return dbNone;
- const mx=Math.max(1,...rows.map(r=>r.v));
- return `<div class="db-vb">${rows.map(r=>`<div data-vt="${esc(r.n+': '+dbMoney(r.v,cur))}"><b>${dbCompact(r.v)}</b><span><i style="height:${r.v/mx*100}%"></i></span><em>${esc(r.n)}</em></div>`).join('')}</div>`;
-}
-/* C16 */
-function dbHBars(rows){
- if(!rows.length)return dbNone;
- const mx=Math.max(1,...rows.map(r=>r.v));
- return rows.map(r=>`<div class="db-hb" data-vt="${esc(r.tip)}"><span>${esc(r.n)}</span><span class="db-track"><i style="width:${r.v/mx*100}%;background:#0E9384"></i></span><b>${r.v}</b></div>`).join('');
-}
-const dbAv=n=>`<span class="db-av">${esc(uiInitials(n||'?'))}</span>`;
-/* C17 */
-const dbRank=rows=>rows.length?rows.map(r=>`<div class="db-rank">${dbAv(r.n)}<span><b>${esc(r.n)}</b><small>${esc(r.s)}</small></span><strong>${r.v}</strong></div>`).join(''):dbNone;
-/* C18 / C19 */
-const dbTable=(heads,rows,num)=>rows.length?`<div class="db-tw"><table class="table table-nowrap custom-table db-t"><thead><tr>${heads.map((h,i)=>`<th${num&&num.includes(i)?' class="n"':''}>${h}</th>`).join('')}</tr></thead><tbody>${rows.map(r=>`<tr>${r.map((c,i)=>`<td${num&&num.includes(i)?' class="n"':''}>${c}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`:dbNone;
-const dbBadge=(tab,name)=>{const r=stgRows(tab).find(x=>x.name==name),c=r?r.color:DB_NS;return `<span class="db-stg"><i style="background:${c}"></i>${esc(name||'Not Set')}</span>`};
-const dbLink=(kind,id,text)=>`<button type="button" class="db-link" onclick="doAct('${kind}','${id}','View')">${esc(text)}</button>`;
+/* a second date before the first does not swap: it becomes the new start */
+function dbCalPick(d){const c=DB.cal;if(c.b||!c.a||d<c.a){c.a=d;c.b=''}else c.b=d;dbCalDraw()}
+function dbCalNav(n){const c=DB.cal,d=new Date(c.vy,c.vm+n,1);c.vm=d.getMonth();c.vy=d.getFullYear();dbCalDraw()}
+function dbCalSet(k,v){DB.cal[k]=+v;dbCalDraw()}
+function dbCalApply(){const c=DB.cal;if(c.a&&c.b)dbSetRange('custom',c.a,c.b)}
 
-/* ---------- C01 header, C02 filters, C03 toggle ---------- */
-function dbHeader(extra){
- const k=S.screen,L=S.L[k],m=DB.trend[k];
- const seg=(v,l)=>`<button type="button" class="${m==v?'on':''}" aria-pressed="${m==v}" onclick="DB.trend['${k}']='${v}';render()">${l}</button>`;
- return `<div class="ph db-ph"><h1>${DB_SCR[k].t}</h1><div class="db-filters">${extra}
-  <div class="allmy" role="group" aria-label="Trend comparison">${seg('mm','M/M')}${seg('yy','Y/Y')}</div>
-  <button type="button" class="fb rng" aria-label="Date range" onclick="rangePop(event)">${I.cal}<span>${uiRng(L.rng.a)} - ${uiRng(L.rng.b)}</span><span class="rcar">▼</span></button>
-  <button type="button" class="fb db-rf" aria-label="Refresh" title="Refresh" onclick="setLoading()">${ti('refresh')}</button></div></div>`;
+/* ---------- loading: every card and widget finishes on its own ---------- */
+function dbReload(ids){
+ ids=ids||DB_ALL;
+ dbTimers.forEach(clearTimeout);dbTimers=[];
+ ids.forEach(i=>DB.pend.add(i));DB.over=true;render();
+ dbTimers.push(setTimeout(()=>{DB.over=false;const o=$('dbs-over');if(o)o.remove()},320));
+ [...DB.pend].forEach((id,i)=>dbTimers.push(setTimeout(()=>{DB.pend.delete(id);dbPaint(id)},380+i*55)));
 }
-/* prototype notes: never part of the product */
-function dbNotes(cur,hasRecords){
- const n=[],r=S.L[S.screen].rng;
- if(SPSET.db.demo&&S.data.dbDemoMonth)n.push('figures include invented demo records');
- if(DB.rateSample)n.push(`amounts use sample exchange rates to ${cur}`);
- let h=n.length?`<div class="db-note">${ti('info-circle')}<span><b>Prototype:</b> ${n.join('; ')}. Switch off in Prototype Controls.</span></div>`:'';
- if(DB.miss)h+=`<div class="db-note warn">${ti('info-circle')}<span>${DB.miss==1?'1 amount has':DB.miss+' amounts have'} no exchange rate to ${cur} and ${DB.miss==1?'is':'are'} left out.</span></div>`;
- const q=presetRange('quarter');
- if(!hasRecords&&!(r.a==q[0]&&r.b==q[1]))h+=`<div class="db-note">${ti('info-circle')}<span>No leads or opportunities were created in this date range.</span><button type="button" class="db-more" onclick="setPreset('quarter')">Show This Quarter</button></div>`;
- return h;
-}
-const dbLoading='<div class="card db-card"><div class="db-none" role="status">Loading...</div></div>';
-const dbStart=()=>{DB.miss=0;DB.rateSample=false};
-
-/* ---------- shared widgets ---------- */
-function dbStageCards(leads,opps,cur,br,col){
- const lr=dbStageRows('Lead Stage',leads,'stage'),or=dbStageRows('Opportunity Stage',opps,'stage');
- or.forEach(r=>{r.val=dbSum(r.items.map(o=>dbAmt(o,'rev',cur,br)));r.extra=r.items.length?cur+' '+dbCompact(r.val):''});
- return dbCard(col,'Lead Stages',dbBars(lr,r=>r.items.length+' leads'),dbMore('leads'),'Current stage of leads created in the range')
-  +dbCard(col,'Opportunity Stages',dbBars(or,r=>`${r.items.length} opportunities, ${dbMoney(r.val,cur)}`),dbMore('opps'),'Current stage of opportunities created in the range');
-}
-function dbSourceItems(leads){
- const g=[...dbGroup(leads,l=>l.source)].sort((a,b)=>b[1].length-a[1].length||a[0].localeCompare(b[0]));
- const top=g.filter(x=>x[0]!='Not Set').slice(0,5),other=dbSum(g.filter(x=>x[0]!='Not Set'&&!top.includes(x)).map(x=>x[1].length)),ns=g.find(x=>x[0]=='Not Set');
- /* colour follows the source, not its rank */
- const names=[...new Set(S.data.leads.map(l=>l.source).filter(Boolean))].sort();
- const out=top.map(x=>({n:x[0],v:x[1].length,c:DB_C[names.indexOf(x[0])%DB_C.length]}));
- if(other)out.push({n:'Other',v:other,c:'#6B7280'});
- if(ns)out.push({n:'Not Set',v:ns[1].length,c:DB_NS});
- return out;
+function dbPaint(id){
+ const el=$('dbs-w-'+id);if(S.screen!='dashSales'||!el)return;
+ const ctx=dbCtx();el.outerHTML=DB_CARDS.includes(id)?dbCard(id,ctx):dbWidget(id,ctx);dbDraw();
 }
 
-/* ---------- Sales Overview ---------- */
-function dbMgmtData(r,sel){
- const inB=x=>sel.includes(x.branch);
- const allL=S.data.leads.filter(l=>inB(l)&&l.createdAsLead!==false),allO=S.data.opps.filter(inB);
- return {allL,allO,leads:allL.filter(l=>dbIn(dbCreated(l),r)),opps:allO.filter(o=>dbIn(dbCreated(o),r)),
-  conv:allL.filter(l=>dbIn(dbConvDay(l),r)),acts:S.data.acts.filter(a=>inB(a)&&dbIn(actDay(a),r))};
-}
-function dbMgmtHTML(){
- dbStart();
- const L=S.L.dashMgmt,r=L.rng,mode=DB.trend.dashMgmt,sel=L.sel.filter(b=>access().includes(b));
- const head=dbHeader(S.user==1?`<div class="bfw" id="bfwrap">${bfHTML('dashMgmt')}</div>`:'');
- if(S.loading)return head+dbLoading;
- if(!sel.length)return head+`<div class="card db-card"><div class="db-none">Select a branch to see data</div></div>`;
- const br=sel.length==1?sel[0]:S.lb,cur=spCfg(br).bc;
- const D=dbMgmtData(r,sel),pr=dbPrev(r,mode),P=dbMgmtData(pr,sel);
- const rate=d=>dbPct(d.leads.filter(l=>dbConvDay(l)).length,d.leads.length);
- const revs=list=>list.map(o=>dbAmt(o,'rev',cur,br)).filter(v=>v!=null);
- const pros=list=>list.map(o=>dbAmt(o,'profit',cur,br)).filter(v=>v!=null);
- const pRev=dbSum(revs(P.opps)),pPro=dbSum(pros(P.opps)),pn=revs(P.opps).length,pAvg=pn?pRev/pn:0;
- const miss=DB.miss;DB.miss=0;
- const rv=revs(D.opps),rev=dbSum(rv),avg=rv.length?rev/rv.length:null;
- const pro=dbSum(pros(D.opps));
- const missCur=DB.miss;
- const cr=rate(D),pcr=rate(P);
- const bk=dbBuckets(r),lab=bk.map(b=>b.l);
- const per=fn=>bk.map(b=>fn(b));
- const money=v=>dbMoney(v,cur);
-
- let h=`<div class="db">`;
- h+=dbKpi('New Leads',D.leads.length,'user-plus','g1',dbDelta(D.leads.length,P.leads.length,mode),P.leads.length)
-  +dbKpi('Converted Leads',D.conv.length,'user-check','g2',dbDelta(D.conv.length,P.conv.length,mode),P.conv.length)
-  +dbKpi('Lead Conversion Rate',cr==null?'—':cr+'%','percentage','g3',dbDelta(cr,pcr,mode,true),pcr==null?'—':pcr+'%')
-  +dbKpi('New Opportunities',D.opps.length,'briefcase','g4',dbDelta(D.opps.length,P.opps.length,mode),P.opps.length);
- h+=dbTile('Expected Revenue',rv.length?money(rev):'—',dbDelta(rv.length?rev:null,pRev,mode))
-  +dbTile('Expected Profit',rv.length?money(pro):'—',dbDelta(rv.length?pro:null,pPro,mode))
-  +dbTile('Average Opportunity Value',money(avg),dbDelta(avg,pAvg,mode));
-
- h+=dbCard('c8','Leads Created vs Converted',dbLines(lab,[{n:'Created',c:'#3B82F6',v:per(b=>D.leads.filter(l=>dbIn(dbCreated(l),b)).length)},{n:'Converted',c:'#2EAD5F',v:per(b=>D.conv.filter(l=>dbIn(dbConvDay(l),b)).length)}]))
-  +dbCard('c4','Leads by Source',dbDonut(dbSourceItems(D.leads)),dbMore('leads'));
- h+=dbStageCards(D.leads,D.opps,cur,br,'c6');
-
- const withOpp=D.leads.filter(l=>D.allO.some(o=>spLeadOf(o)===l));
- const oppsOf=l=>D.allO.filter(o=>spLeadOf(o)===l);
- const withInq=withOpp.filter(l=>oppsOf(l).some(o=>dbInqN(o))),withQuo=withOpp.filter(l=>oppsOf(l).some(o=>dbQuoN(o)));
- const parties=[...dbGroup(D.opps,o=>o.party)].map(([n,list])=>({n,raw:dbSum(revs(list)),s:list.length==1?'1 opportunity':list.length+' opportunities'})).filter(x=>x.raw).sort((a,b)=>b.raw-a.raw).slice(0,5).map(x=>({...x,v:money(x.raw)}));
- h+=dbCard('c6','Sales Funnel',dbFunnel([{n:'Leads',v:D.leads.length},{n:'With Opportunity',v:withOpp.length},{n:'With Inquiry',v:withInq.length},{n:'With Quotation',v:withQuo.length}]),'','Leads created in the range and how far each has gone')
-  +dbCard('c6','Top 5 Parties by Expected Revenue',dbRank(parties),dbMore('opps'));
-
- const byOwner=[...dbGroup(D.opps,o=>o.owner)].map(([n,list])=>({n,v:dbSum(revs(list))})).filter(x=>x.v).sort((a,b)=>b.v-a.v).slice(0,5);
- const lanes=[...dbGroup(D.opps.filter(o=>o.lane),o=>o.lane)].sort((a,b)=>b[1].length-a[1].length||a[0].localeCompare(b[0])).slice(0,5).map(([n,list])=>({n,v:list.length,tip:`${n}: ${list.length} opportunities, ${money(dbSum(revs(list)))}`}));
- h+=dbCard('c6','Expected Revenue by Sales Person',dbVBars(byOwner,cur),'',`Top 5 opportunity owners, ${cur}`)+dbCard('c6','Top 5 Trade Lanes',dbHBars(lanes),'','By number of opportunities');
-
- const people=[...new Set([...D.leads,...D.conv,...D.opps,...D.acts].map(x=>x.owner).filter(Boolean))];
- const perf=people.map(u=>{
-  const ls=D.leads.filter(x=>x.owner==u),os=D.opps.filter(x=>x.owner==u),cv=ls.filter(l=>dbConvDay(l)).length;
-  return {u,rev:dbSum(revs(os)),row:[`<span class="db-who">${dbAv(u)}${esc(u)}</span>`,ls.length,D.conv.filter(x=>x.owner==u).length,ls.length?dbPct(cv,ls.length)+'%':'—',os.length,
-   os.length?dbPct(os.filter(dbInqN).length,os.length)+'%':'—',os.length?dbPct(os.filter(dbQuoN).length,os.length)+'%':'—',money(dbSum(revs(os))),money(dbSum(pros(os))),D.acts.filter(x=>x.owner==u).length]};
- }).sort((a,b)=>b.rev-a.rev||a.u.localeCompare(b.u));
- h+=dbCard('c12','Sales Person Performance',dbTable(['Sales Person','Leads Owned','Converted','Conversion %','Opportunities','Inquiry %','Quotation %','Expected Revenue','Expected Profit','Activities'],perf.map(x=>x.row),[1,2,3,4,5,6,7,8,9]));
-
- h+='</div>';
- DB.miss=Math.max(missCur,0);
- return head+dbNotes(cur,D.leads.length+D.opps.length>0)+h;
+/* ---------- KPI cards ---------- */
+function dbCtx(){const D=dbData(DB.rng);return {D,P:dbData(dbPrev(DB.rng,DB.mode))}}
+const DB_ARROW={up:'<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M8 11V2M4.5 5.5 8 2l3.5 3.5M3 14h10"/></svg>',down:'<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M8 2v9M4.5 7.5 8 11l3.5-3.5M3 14h10"/></svg>'};
+const dbChange=(cur,prev)=>prev?Math.round((cur-prev)/Math.abs(prev)*100):cur?Math.round(cur):0;
+const dbSigned=(v,txt)=>(v>0?'+':v<0?'-':'')+txt;
+function dbCard(id,{D,P}){
+ const num=(t,ic,f,fmt)=>{const c=f(D),p=f(P),x=dbChange(c,p);return {t,ic,v:fmt(c),x,txt:dbSigned(x,Math.abs(x)+'%'),prev:fmt(p)}};
+ let k;
+ if(id=='c0')k=num('New Leads','user-plus',d=>d.leads.length,String);
+ else if(id=='c1')k=num('Converted Leads','user-check',d=>d.conv.length,String);
+ else if(id=='c3')k=num('New Opportunities','briefcase',d=>d.opps.length,String);
+ else if(id=='c4')k=num('Estimated Revenue','currency-dollar',d=>dbSum(d.opps.map(x=>x.rev)),dbMoney);
+ else k=num('Estimated Profit','chart-line',d=>dbSum(d.opps.map(x=>x.pro)),dbMoney);
+ const dn=k.x<0,pend=DB.pend.has(id);
+ return `<section class="dbs-kpi ${dn?'down':'up'}" id="dbs-w-${id}" data-vt="${esc(`${k.t}: ${k.v}\nPrevious: ${k.prev}`)}">
+  <svg class="dbs-flag" viewBox="0 0 26 54" aria-hidden="true"><path d="M0 0H26C17 3 9 9 8 21V37C8 46 4 50 0 54Z"/></svg>
+  <div><p>${k.t}</p><h2>${k.v}</h2><p class="dbs-chg">${DB_ARROW[dn?'down':'up']}${k.txt} <span>Previous: ${k.prev}</span></p></div>
+  <span class="dbs-av">${ti(k.ic)}</span>${pend?'<span class="dbs-spin" role="status" aria-label="Loading..."></span>':''}</section>`;
 }
 
-/* ---------- Sales Person Overview ---------- */
-/* users who created or own a Lead, Opportunity or Activity created in the range; the logged-in user is always listed */
-function dbUsers(r){
- const set=new Set([ME]);
- [S.data.leads,S.data.opps,S.data.acts].forEach(list=>list.forEach(x=>{if(dbIn(dbCreated(x),r)){[x.owner,x.createdBy||x.creator].forEach(u=>{if(u&&SPSET.users.includes(u))set.add(u)})}}));
- return [...set].sort(spCmp);
+/* ---------- widgets: one definition of figures, shown as pie, bar, line or table ---------- */
+/* {cats, series:[{n,v}], cols, rows (table), tips (per category), axis, money, pie (series index)} */
+function dbModel(id,{D}){
+ const bc=D.bc,r=DB.rng,money=dbMoney;
+ if(id=='time'||id=='lcc'){
+  const bk=dbBuckets(r),inb=(list,f,b)=>list.filter(x=>dbIn(f(x),b));
+  const series=id=='time'
+   ?[{n:'Estimated Revenue',v:bk.map(b=>dbSum(inb(D.opps,x=>dbCreated(x.o),b).map(x=>x.rev)))},{n:'Estimated Profit',v:bk.map(b=>dbSum(inb(D.opps,x=>dbCreated(x.o),b).map(x=>x.pro)))}]
+   :[{n:'Created',v:bk.map(b=>inb(D.leads,dbCreated,b).length)},{n:'Converted',v:bk.map(b=>inb(D.conv,dbConvDay,b).length)}];
+  const full=bk.map(b=>b.a==b.b?uiRng(b.a):`${uiRng(b.a)} - ${uiRng(b.b)}`),m=id=='time';
+  return {cats:bk.map(b=>b.l),full,series,money:m,axis:m?bc:'Leads',cols:['Date',...series.map(s=>s.n)],rows:full.map((d,i)=>[d,...series.map(s=>m?money(s.v[i]):s.v[i])]),
+   empty:!series.some(s=>s.v.some(Boolean))};
+ }
+ const count=(items,head,unit,axis)=>{const tot=dbSum(items.map(x=>x.v));
+  return {cats:items.map(x=>x.n),series:[{n:unit,v:items.map(x=>x.v)}],axis,legend:items.map(x=>`${x.n} - ${x.v}`),
+   tips:items.map(x=>`${x.n}: ${x.v} (${(x.v/tot*100).toFixed(1)}%)`),cols:[head,unit,'%'],rows:items.map(x=>[x.n,x.v,(x.v/tot*100).toFixed(1)+'%']),empty:!tot}};
+ if(id=='src')return count(dbCounts(D.leads.filter(l=>l.source),l=>l.source),'Source','Leads','Leads');
+ if(id=='lbp')return count(dbCounts(D.leads,dbPerson),'Sales Person','Leads','Leads');
+ if(id=='obp')return count(dbCounts(D.opps,x=>dbPerson(x.o)),'Sales Person','Opportunities','Opportunities');
+ if(id=='rbp'){const o=dbByOwnerMoney(D);
+  return {cats:o.map(x=>x.n),series:[{n:'Estimated Revenue',v:o.map(x=>x.rev)},{n:'Estimated Profit',v:o.map(x=>x.pro)}],money:true,axis:bc,
+   tips:o.map(x=>`${x.n}\nEstimated Revenue: ${money(x.rev)}\nEstimated Profit: ${money(x.pro)}`),legend:o.map(x=>`${x.n} - ${money(x.rev)}`),
+   cols:['Sales Person','Estimated Revenue','Estimated Profit'],rows:o.map(x=>[x.n,money(x.rev),money(x.pro)]),empty:!o.length}}
+ if(id=='party'){const o=dbParties(D);
+  return {cats:o.map(x=>x.n),series:[{n:'Estimated Revenue',v:o.map(x=>x.v)}],money:true,axis:bc,legend:o.map(x=>`${x.n} - ${money(x.v)}`),
+   tips:o.map(x=>`${x.n}\nOpportunities: ${x.count}\nEstimated Revenue: ${money(x.v)}`),cols:['Party','Opportunities','Estimated Revenue'],rows:o.map(x=>[x.n,x.count,money(x.v)]),empty:!o.length}}
+ const o=dbLanes(D);
+ return {cats:o.map(x=>x.n),series:[{n:'Opportunities',v:o.map(x=>x.v)}],axis:'Opportunities',legend:o.map(x=>`${x.n} - ${x.v}`),
+  tips:o.map(x=>`${x.n}: ${x.v} opportunities`),cols:['Trade Lane','Opportunities'],rows:o.map(x=>[x.n,x.v]),empty:!o.length};
 }
-function dbExecData(r,u){
- const allL=S.data.leads.filter(l=>l.owner==u&&l.createdAsLead!==false),allO=S.data.opps.filter(o=>o.owner==u),allA=S.data.acts.filter(a=>a.owner==u);
- return {allL,allO,allA,leads:allL.filter(l=>dbIn(dbCreated(l),r)),opps:allO.filter(o=>dbIn(dbCreated(o),r)),conv:allL.filter(l=>dbIn(dbConvDay(l),r)),acts:allA.filter(a=>dbIn(actDay(a),r))};
+/* Management table with "Items per page" and previous / next */
+function dbTable(id,cols,rows,foot){
+ const sizes=[5,10,25,50],size=DB.size[id]||(id=='perf'?10:5),tot=rows.length,pages=Math.max(1,Math.ceil(tot/size));
+ const pg=Math.min(DB.pg[id]||1,pages),st=(pg-1)*size,part=rows.slice(st,st+size);
+ const cell=(c,i,tag)=>`<${tag}${i?' class="n"':''}>${esc(String(c))}</${tag}>`;
+ const body=tot?part.map(r=>`<tr data-vt="${esc(cols.map((h,i)=>`${h}: ${r[i]}`).join('\n'))}">${r.map((c,i)=>cell(c,i,'td')).join('')}</tr>`).join(''):`<tr><td class="none" colspan="${cols.length}">No Data Found</td></tr>`;
+ return `<div class="dbs-tw"><table class="dbs-t"><thead><tr>${cols.map((c,i)=>cell(c,i,'th')).join('')}</tr></thead><tbody>${body}</tbody>${foot&&tot?`<tfoot><tr>${foot.map((c,i)=>cell(c,i,'td')).join('')}</tr></tfoot>`:''}</table></div>
+  <div class="dbs-pg"><label>Items per page: <select onchange="dbPage('${id}',1,+this.value)">${sizes.map(n=>`<option ${n==size?'selected':''}>${n}</option>`).join('')}</select></label><span>${tot?`${st+1} - ${st+part.length} of ${tot}`:'0 of 0'}</span>
+  <span><button type="button" aria-label="Previous page" ${pg<=1?'disabled':''} onclick="dbPage('${id}',${pg-1})">‹</button> <button type="button" aria-label="Next page" ${pg>=pages?'disabled':''} onclick="dbPage('${id}',${pg+1})">›</button></span></div>`;
 }
-function dbActRows(list){
- return list.map(a=>[dbLink('act',a.id,a.title),esc(a.type),esc(a.party||'—'),`${uiRng(actDay(a))} ${actLocal(a.startInstant).slice(11,16)}`,esc(a.pri||'—'),dbBadge('Activity Status',a.status)]);
+function dbPage(id,p,size){if(size)DB.size[id]=size;DB.pg[id]=p;dbPaint(id)}
+const dbViewsOf=id=>id=='perf'?[]:DB_VIEWS.filter(v=>!(v[0]=='pie'&&(id=='time'||id=='lcc')));
+function dbSetView(id,v){DB.view[id]=v;DB.pg[id]=1;dbClosePop();dbPaint(id)}
+function dbViewMenu(e,id){
+ showPop(e,`<div class="dbs-menu" onclick="event.stopPropagation()">${dbViewsOf(id).map(([v,t])=>`<button type="button" class="${DB.view[id]==v?'on':''}" onclick="dbSetView('${id}','${v}')">${t}</button>`).join('')}</div>`,220);
 }
-function dbExecHTML(){
- dbStart();
- const L=S.L.dashExec,r=L.rng,mode=DB.trend.dashExec,users=dbUsers(r);
- if(!DB.user||!users.includes(DB.user))DB.user=ME;
- const u=DB.user,cur=spCfg(S.lb).bc,br=S.lb;
- const head=dbHeader(`<label class="db-user">${ti('user')}<span class="visually-hidden">User</span><select aria-label="User" onchange="DB.user=this.value;setLoading()">${users.map(x=>`<option value="${esc(x)}" ${x==u?'selected':''}>${esc(x)}${x==ME?' (Me)':''}</option>`).join('')}</select></label>`);
- if(S.loading)return head+dbLoading;
- const D=dbExecData(r,u),pr=dbPrev(r,mode),P=dbExecData(pr,u);
- const revs=list=>list.map(o=>dbAmt(o,'rev',cur,br)).filter(v=>v!=null),money=v=>dbMoney(v,cur);
- const pRev=dbSum(revs(P.opps));DB.miss=0;
- const rv=revs(D.opps),rev=dbSum(rv),miss=DB.miss;
- const who=u==ME?'My':esc(spFirst(u))+'’s';
+function dbWidget(id,ctx){
+ const views=dbViewsOf(id),view=DB.view[id],title=DB_TITLE[id];
+ const btns=views.length?`<span class="dbs-acts dbs-vbtns">${views.map(([v,t,p])=>`<button type="button" class="${view==v?'on':''}" title="${t}" aria-label="${t}" aria-pressed="${view==v}" onclick="dbSetView('${id}','${v}')"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="${p}"/></svg></button>`).join('')}</span><button type="button" class="dbs-kebab" aria-label="Chart type" onclick="dbViewMenu(event,'${id}')">${ti('dots-vertical')}</button>`:'';
+ let body;
+ if(id=='perf'){
+  const {rows,total}=dbPerf(ctx.D),line=r=>[r.n,r.leads,r.opps,dbMoney(r.rev),dbMoney(r.pro),r.close,r.conv,r.leads?(r.conv/r.leads*100).toFixed(1)+'%':'—'];
+  body=dbTable(id,['Sales Person','Lead Count','Opportunity Count','Estimated Revenue','Estimated Profit','Estimated Closures','Converted Count','Converted %'],rows.map(line),line(total));
+ }else{
+  const m=dbModel(id,ctx);DB.spec[id]=m;
+  body=view=='table'?dbTable(id,m.cols,m.empty?[]:m.rows):m.empty?'<div class="dbs-none">No Data Found</div>':`<div class="dbs-chart" data-w="${id}"></div>`;
+ }
+ return `<section class="dbs-w${id=='perf'?' full':''}" id="dbs-w-${id}"><div class="dbs-wh"><h3 title="${title}">${title}</h3><span class="dbs-acts">${btns}</span></div><div class="dbs-wb">${body}${DB.pend.has(id)?'<span class="dbs-spin" role="status" aria-label="Loading..."></span>':''}</div></section>`;
+}
 
- let h='<div class="db">';
- h+=dbKpi(`${who} Leads`,D.leads.length,'user-plus','g1',dbDelta(D.leads.length,P.leads.length,mode),P.leads.length)
-  +dbKpi('Converted Leads',D.conv.length,'user-check','g2',dbDelta(D.conv.length,P.conv.length,mode),P.conv.length)
-  +dbKpi(`${who} Opportunities`,D.opps.length,'briefcase','g4',dbDelta(D.opps.length,P.opps.length,mode),P.opps.length)
-  +dbKpi('Expected Revenue',rv.length?money(rev):'—','currency-dollar','g3',dbDelta(rv.length?rev:null,pRev,mode),money(pRev));
-
- const stat=dbStageRows('Activity Status',D.acts,'status').filter(x=>x.items.length).map(x=>({n:x.n,v:x.items.length,c:x.c}));
- const now=nowMs(),at=a=>Date.parse(a.startInstant);
- const up=D.allA.filter(a=>at(a)>=now).sort((a,b)=>at(a)-at(b));
- const heads=['Title','Type','Party','Date and Time','Priority','Status'];
- h+=dbCard('c4','Activity by Status',dbDonut(stat),dbMore('acts'),'By activity date')
-  +dbCard('c8','Upcoming Activities',dbTable(heads,dbActRows(up.slice(0,6))),dbMore('acts'),up.length>6?`Next 6 of ${up.length}, from now on`:'From now on');
-
- h+=dbStageCards(D.leads,D.opps,cur,br,'c6');
- const latest=list=>[...list].sort((a,b)=>dbCreated(b).localeCompare(dbCreated(a))).slice(0,5);
- h+=dbCard('c12','Recent Leads',dbTable(['Company','Stage','Temperature','Created'],latest(D.leads).map(l=>[dbLink('lead',l.id,l.name),dbBadge('Lead Stage',l.stage),esc(l.temp||'Not Set'),uiRng(dbCreated(l))])),dbMore('leads'))
-  +dbCard('c12','Recent Opportunities',dbTable(['Name','Party','Stage','Expected Revenue','Est. Closure'],latest(D.opps).map(o=>[dbLink('opp',o.id,o.n),esc(o.party),dbBadge('Opportunity Stage',o.stage),money(dbAmt(o,'rev',cur,br)),o.closure?uiRng(o.closure):'—']),[3]),dbMore('opps'));
- h+='</div>';
- DB.miss=miss;
- const empty=!D.leads.length&&!D.opps.length&&!D.acts.length;
- return head+dbNotes(cur,D.leads.length+D.opps.length>0)+(empty?`<div class="card db-card"><div class="db-none">No data</div></div>`:h);
+/* ---------- charts: inline SVG drawn at the card's real size, in tints of the primary colour ---------- */
+const dbTint=(i,n)=>{const p=n>8?Math.round(100-i*84/(n-1)):[100,80,64,50,38,30,24,19][i%8];return p==100?'var(--primary)':`color-mix(in srgb,var(--primary) ${p}%,#fff)`};
+const dbSeriesCol=i=>i?dbTint(3):dbTint(0);
+const dbCut=(t,n)=>t.length>n?t.slice(0,n-1)+'…':t;
+const dbLeg=list=>`<div class="dbs-leg">${list.map(([t,c])=>`<span><i style="background:${c}"></i>${esc(t)}</span>`).join('')}</div>`;
+function dbPieSVG(m,W,H){
+ const v=m.series[0].v.map(x=>Math.max(0,x)),tot=dbSum(v),stack=W<430;
+ const size=Math.max(120,Math.min(stack?H-(v.length>8?150:110):H-12,stack?W-10:W*.55,320)),R=size/2;
+ const at=a=>[R+R*Math.sin(a),R-R*Math.cos(a)].map(n=>n.toFixed(2)).join(' ');
+ let a=0;
+ const seg=v.map((x,i)=>{if(!x)return '';const st=a;a+=x/tot*Math.PI*2;const common=`style="fill:${dbTint(i,v.length)};stroke:var(--ui-surface);stroke-width:1.5" data-vt="${esc(m.tips[i])}" tabindex="0"`;
+  return x==tot?`<circle cx="${R}" cy="${R}" r="${R}" ${common}/>`:`<path d="M${R} ${R}L${at(st)}A${R} ${R} 0 ${a-st>Math.PI?1:0} 1 ${at(a)}Z" ${common}/>`}).join('');
+ return `<div class="dbs-pie${stack?' stack':''}${v.length>8?' many':''}"><svg width="${size}" height="${size}" viewBox="0 0 ${size} ${size}" role="img">${seg}</svg>${dbLeg(m.legend.map((t,i)=>[t,dbTint(i,v.length)]))}</div>`;
 }
+/* axis frame shared by bar and line */
+function dbXYSVG(m,W,H,line){
+ const n=m.cats.length,ser=m.series,single=ser.length==1,fmt=v=>String(Math.round(v));
+ const all=ser.flatMap(s=>s.v),hi=Math.max(0,...all),lo=Math.min(0,...all);
+ const raw=(hi-lo)/5||1,mag=Math.pow(10,Math.floor(Math.log10(raw)));let step=[1,2,2.5,5,10].map(f=>f*mag).find(s=>s>=raw);if(step<1)step=1;
+ const top=Math.ceil(hi/step)*step||step,bot=Math.floor(lo/step)*step;
+ const legend=!single?ser.map((s,i)=>[s.n,dbSeriesCol(i)]):!line?m.cats.map((c,i)=>[c,dbTint(i,n)]):[[ser[0].n,dbSeriesCol(0)]];
+ const legH=legend.length>4||W<430?84:34,h=Math.max(170,H-legH),ml=Math.max(30,Math.max(fmt(top).length,fmt(bot).length)*6.5+12),pw=Math.max(60,W-ml-6),gw=pw/n;
+ const barW=Math.max(3,Math.min(gw*.72/ser.length,line?0:90)),lblLen=Math.max(...all.map(v=>fmt(v).length))*6.2;
+ const values=!line||n<=12,turnV=values&&lblLen>(line?gw/ser.length:barW+3),turnX=Math.max(...m.cats.map(c=>c.length))*6>gw-4;
+ const mt=22+(turnV?lblLen:14),mb=turnX?68:24,ph=Math.max(60,h-mt-mb);
+ const y=v=>mt+(top-v)/(top-bot)*ph,y0=y(0),x=i=>ml+gw*(i+.5);
+ let s=`<text x="${ml}" y="11">${esc(m.axis)}</text>`;
+ for(let v=bot;v<=top+step/2;v+=step)s+=`<line x1="${ml}" x2="${ml+pw}" y1="${y(v)}" y2="${y(v)}" style="stroke:var(--ui-line)"/><text x="${ml-8}" y="${y(v)+4}" text-anchor="end">${fmt(v)}</text>`;
+ s+=`<line x1="${ml}" x2="${ml+pw}" y1="${y0}" y2="${y0}" style="stroke:var(--ui-mut)"/>`;
+ const lab=(v,cx,cy)=>turnV?`<text class="v" transform="translate(${cx+3.5},${cy-4}) rotate(-90)">${fmt(v)}</text>`:`<text class="v" x="${cx}" y="${cy-5}" text-anchor="middle">${fmt(v)}</text>`;
+ const tip=i=>esc(m.tips?m.tips[i]:[m.full[i],...ser.map(q=>`${q.n}: ${m.money?dbMoney(q.v[i]):q.v[i]}`)].join('\n'));
+ if(line){
+  ser.forEach((q,k)=>{const pts=q.v.map((v,i)=>`${x(i).toFixed(1)},${y(v).toFixed(1)}`).join(' '),c=dbSeriesCol(k);
+   s+=`<polygon points="${x(0)},${y0} ${pts} ${x(n-1)},${y0}" style="fill:${dbTint(k?4:2)};opacity:${k?.25:.4}"/><polyline points="${pts}" style="fill:none;stroke:${c};stroke-width:3.5;stroke-linejoin:round"/>`;
+   q.v.forEach((v,i)=>{s+=`<circle cx="${x(i)}" cy="${y(v)}" r="${n>45?1.8:3}" style="fill:var(--ui-surface);stroke:${c};stroke-width:1.5"/>`+(values&&(!k||v!=ser[0].v[i])?lab(v,x(i),y(v)-2):'')})});
+ }else{
+  const gap=ser.length>1?2:0;
+  ser.forEach((q,k)=>q.v.forEach((v,i)=>{const bx=x(i)-(barW*ser.length+gap)/2+k*(barW+gap),yy=y(v);
+   s+=`<rect x="${bx.toFixed(1)}" y="${Math.min(yy,y0).toFixed(1)}" width="${barW.toFixed(1)}" height="${Math.abs(y0-yy).toFixed(1)}" style="fill:${single?dbTint(i,n):dbSeriesCol(k)}"/>`+lab(v,bx+barW/2,Math.min(yy,y0))}));
+ }
+ const every=Math.max(1,Math.ceil((turnX?22:1)/gw)),maxC=turnX?15:Math.max(4,Math.floor(gw/6));
+ m.cats.forEach((c,i)=>{if(i%every)return;const t=esc(dbCut(c,maxC));s+=turnX?`<text transform="translate(${x(i)+4},${mt+ph+14}) rotate(-32)" text-anchor="end">${t}</text>`:`<text x="${x(i)}" y="${mt+ph+16}" text-anchor="middle">${t}</text>`});
+ for(let i=0;i<n;i++)s+=`<rect class="hit" x="${ml+gw*i}" y="${mt}" width="${gw}" height="${ph}" data-vt="${tip(i)}" tabindex="0"/>`;
+ return `<svg width="${W}" height="${h}" viewBox="0 0 ${W} ${h}" role="img">${s}</svg>${dbLeg(legend)}`;
+}
+function dbDraw(){
+ document.querySelectorAll('.dbs-chart').forEach(el=>{
+  const id=el.dataset.w,m=DB.spec[id];if(!m)return;
+  const W=(el.clientWidth||628)-28,H=(el.clientHeight||364)-24;
+  el.innerHTML=DB.view[id]=='pie'?dbPieSVG(m,W,H):dbXYSVG(m,W,H,DB.view[id]=='line');
+ });
+}
+let dbResizeT;window.addEventListener('resize',()=>{clearTimeout(dbResizeT);dbResizeT=setTimeout(()=>{if(S.screen=='dashSales')dbDraw()},150)});
+
+/* ---------- the screen ---------- */
+/* prototype note above the cards, only when the range is empty */
+function dbNotes({D}){
+ const r=DB.rng,q=dbRange('quarter');
+ return !D.leads.length&&!D.opps.length&&!(r.a==q[0]&&r.b==q[1])?`<div class="dbs-note">${ti('info-circle')}<span>No leads or opportunities were created in this date range.</span></div>`:'';
+}
+function dbHTML(){
+ if(!DB)dbDefaults();
+ const ctx=dbCtx();DB.spec={};
+ return `<div class="dbs">${dbHeader()}<div class="dbs-wrap">${DB.over?`<div class="dbs-over" id="dbs-over"><img src="${LPBIRD}" alt="Loading..."></div>`:''}${dbNotes(ctx)}
+  <div class="dbs-kpis">${DB_CARDS.map(id=>dbCard(id,ctx)).join('')}</div>
+  <div class="dbs-grid">${Object.keys(DB_TITLE).map(id=>dbWidget(id,ctx)).join('')}</div></div></div>`;
+}
+
+/* ---------- menu, permission, open, branch change ---------- */
+NAVT[0][2].push(["Sales Overview",'tachometer-alt',0,'dashSales']);
+const dbSbBase=sbRows;
+sbRows=function(list,lv,path){return dbSbBase(list.filter(n=>!(n[3]=='dashSales'&&!SPSET.db.view)),lv,path)};
+function dbDeny(){toast(DB_NOVIEW,'dbi');const t=$('toast').lastElementChild,i=t&&t.querySelector('i');if(i)i.className='ti ti-info-circle'}
+const dbGoBase=go;
+go=function(k){
+ if(k!='dashSales'){dbGoBase(k);return}
+ if(!SPSET.db.view){dbGoBase('landing');dbDeny();return}
+ uiLeave(()=>{dbDefaults();NAV.open['0']=true;dbGoBase(k);dbReload()});
+};
+const dbAppBase=appHTML;
+appHTML=function(){return S.screen=='dashSales'?dbHTML():dbAppBase()};
+const dbRenderBase=render;
+render=function(){
+ if(S.screen=='dashSales'&&!SPSET.db.view){S.screen='landing';DB=null;dbDeny()}
+ if(S.screen=='dashSales'&&DB&&DB.br!=S.lb){DB.br=S.lb;DB.pg={};dbClosePop();dbReload();return}
+ dbRenderBase();
+ if(S.screen=='dashSales')dbDraw();
+};
+/* switching branch from the top bar keeps this screen open and reloads it for the new branch */
+const dbPickBase=auPick;
+auPick=function(b){if(S.screen!='dashSales'){dbPickBase(b);return}UI.auth='';auPaint();setLB(b)};
+/* direct address: ...#dashSales */
+const dbHash=()=>{if(location.hash=='#dashSales')go('dashSales')};
+window.addEventListener('hashchange',dbHash);setTimeout(dbHash,0);
 
 /* ---------- Prototype Controls ---------- */
 function dbSet(k,v){SPSET.db[k]=v;spSaveSet();render()}
 const dbPcBase=pcBodyHTML;
 pcBodyHTML=function(){
  const c=(k,l)=>`<label class="chk"><input type="checkbox" ${SPSET.db[k]?'checked':''} onchange="dbSet('${k}',this.checked)"> ${l}</label>`;
- return `<section><h4>Sales Dashboard</h4>${c('m','Sales Overview permission')}${c('e','Sales Person Overview permission')}${c('demo','Include dashboard demo records')}${c('rates','Use sample exchange rates where none is set')}</section>`+dbPcBase();
+ return `<section><h4>Sales Dashboard</h4>${c('view','Sales Overview permission (View)')}${c('demo','Include dashboard demo records')}${c('rates','Use sample exchange rates where none is set')}</section>`+dbPcBase();
 };
 /* ============ Dashboard demo records (invented, for demos only). Every record carries dbDemo:true. Names start with dbd / DBD ============
    Dated from today: the last seven months and the same stretch a year earlier, so every date preset has figures to compare.
-   All sit in branch A (the default view). Prototype Controls > Sales Dashboard switches them off. */
-SPSET.db.demo=SPSET.db.demo!==false;
+   Made for branch A and for the logged-in branch. Demo users are listed in SPSET.dbDemoUsers. Prototype Controls > Sales Dashboard switches them off. */
+const DBD_VER=3;
 const DBD_NAMES=['Bluewater','Redstone','Silverline','Greenfield','Northgate','Eastport','Summit','Lakeside','Ironbridge','Maplewood','Sunridge','Clearwater','Oakhaven','Falcon','Meridian','Harborview','Stonecrest','Brightpath','Westfield','Pinecrest'];
 const DBD_KIND=['Textiles','Foods','Electronics','Pharma','Motors','Chemicals','Furnishings','Apparel'];
 const DBD_LANES=[['DXB-LHR','United Arab Emirates','United Kingdom','Air Shipment'],['PVG-LHR','China','United Kingdom','Air Shipment'],['Shanghai-Felixstowe','China','United Kingdom','Sea Shipment'],['Mundra-Southampton','India','United Kingdom','Sea Shipment'],['FRA-DXB','Germany','United Arab Emirates','Air Shipment'],['Chattogram-Rotterdam','Bangladesh','Netherlands','Sea Shipment']];
-const DBD_SRC=['Advertisement','Trade Show','External Referral','Seminar','Employee Referral'];
+/* 0-6 own leads and opportunities, 7 only opportunities, 8 only an Estimated Closure Date in the current month, 9 no record at all */
+const DBD_USERS=['Nadia Karim','Daniel Okafor','Priya Nair','Lucas Meyer','Mei Chen','Arif Hossain','Elena Rossi','Tom Baker','Grace Mensah','Yuki Tanaka'];
 
-function dbdRemove(){
- ['leads','opps','acts'].forEach(k=>{S.data[k]=S.data[k].filter(x=>!x.dbDemo)});
- delete S.data.dbDemoMonth;
+function dbdUsersAdd(){
+ const mine=SPSET.dbDemoUsers||(SPSET.dbDemoUsers=[]);let ch=false;
+ DBD_USERS.forEach(n=>{if(!SPSET.users.some(u=>u.toLowerCase()==n.toLowerCase())&&SPSET.users.length<30){SPSET.users.push(n);SPSET.ub[n]='A';if(!mine.includes(n))mine.push(n);ch=true}});
+ if(ch){spApplyUsers();spSaveSet()}
 }
-function dbdAdd(){
- const today=todayAct(),t=pd(today),y=t.getFullYear(),m=t.getMonth();
- const users=SPSET.users.slice(0,4);
+function dbdUsersRemove(){
+ const mine=SPSET.dbDemoUsers||[];if(!mine.length)return;
+ SPSET.users=SPSET.users.filter(u=>!mine.includes(u));mine.forEach(n=>delete SPSET.ub[n]);SPSET.dbDemoUsers=[];
+ if(mine.includes(ME)){ME=SPSET.users[0];SPSET.me=ME}
+ spApplyUsers();spSaveSet();
+}
+/* br: remove only that branch's demo records; without it, all of them */
+function dbdRemove(br){
+ ['leads','opps','acts'].forEach(k=>{S.data[k]=S.data[k].filter(x=>!(x.dbDemo&&(!br||x.branch==br)))});
+ if(br&&S.data.dbDemo)S.data.dbDemo.br=S.data.dbDemo.br.filter(b=>b!=br);
+ else{delete S.data.dbDemo;delete S.data.dbDemoMonth}
+}
+function dbdAdd(br){
+ const today=spToday(),t=pd(today),y=t.getFullYear(),m=t.getMonth(),pre='DBD'+br;
+ const base=SPSET.users.filter(u=>!DBD_USERS.includes(u)).slice(0,4);
+ const full=[...base,...DBD_USERS.slice(0,7)],onlyOpps=DBD_USERS[7],onlyClose=DBD_USERS[8];
  const stages=tab=>[...stgRows(tab)].filter(r=>r.status=='Active').sort((a,b)=>a.order-b.order).map(r=>r.name);
  const LS=stages('Lead Stage'),OS=stages('Opportunity Stage'),AS=stages('Activity Status');
- /* months back from the current one: enough history for every date preset and its M/M and Y/Y comparison.
-    [months back, last usable day, leads per user, activities per user] */
- const periods=[0,1,2,3,4,5,6,11,12,13,14,15,16,17].map(back=>{const first=new Date(y,m-back,1);
-  return [back,first,back?new Date(y,m-back+1,0).getDate():t.getDate(),back==0?6:back==1?5:back==12?4:2,back==0?16:back==1?12:back==12?13:4]});
+ /* leads per user: current month, last month, the same month a year ago, any other month */
+ const NUM={0:[5,4,4,3,3,2,2,2,1,1,1],1:[4,3,3,3,2,2,2,1,1,1,1],12:[3,2,2,2,2,1,1,1,1,0,0]};
  const day=(first,n)=>ymd(new Date(first.getFullYear(),first.getMonth(),n));
  const at=(d,h)=>`${d}T${pad(h)}:00:00.000Z`;
- let n=0,on=Math.max(0,...S.data.opps.map(o=>+o.no||0)),an=0,iq=0,qt=0;
- periods.forEach(([back,first,days,count,actN],pi)=>users.forEach((u,ui)=>{
-  const mine=[],myOpps=[];
-  for(let i=0;i<count;i++){
-   const k=n++,name=`${DBD_NAMES[k%DBD_NAMES.length]} ${DBD_KIND[(k*3+Math.floor(k/DBD_NAMES.length))%DBD_KIND.length]}`;
-   const cd=day(first,1+(i*2+ui)%days),conv=i%3==0&&!(back==0&&ui==3&&i>0);
-   let cvd=addDays(cd,2+i%4);const lim=back?day(first,days):today;if(cvd>lim)cvd=lim;
-   const lead={id:'DBDL'+k,dbDemo:true,name:S.data.leads.some(l=>l.name==name)?name+' '+k:name,loc:'Dover, United Kingdom',city:'Dover',country:'United Kingdom',state:'',zip:'',a1:'Demo Park '+(k+1),a3:'',addr:`Demo Park ${k+1}, Dover, United Kingdom`,
-    stage:LS[(i+(back?ui+pi:0))%LS.length],status:'Active',temp:['Hot','Warm','Cold'][(i+ui)%3],source:DBD_SRC[(k+Math.floor(k/7))%DBD_SRC.length],owner:u,createdBy:u,createdDate:cd,d:cd,branch:'A',fav:false,role:'Customer',code:'DEMO'+(100+k),
-    industry:'',notes:'Demo record for the Sales dashboard',short:'',legal:'',cemail:'',cphone:'',web:'',service:'',networks:'',pc:'',pcEmail:'',pcPhone:'',pcDesig:'',convStatus:conv?'Converted':'Pending'};
-   if(conv)lead.convertedAt=at(cvd,6);
-   S.data.leads.push(lead);mine.push(lead);
-  }
-  /* one opportunity per lead plus one more on the first lead; about half get an inquiry, a third a quotation */
-  [...mine,mine[0]].forEach((l,i)=>{
-   const k=on++,ln=DBD_LANES[(k+Math.floor(k/5))%DBD_LANES.length],cur=['GBP','USD','EUR','GBP','AED'][k%5];
-   const rev=(18+((k*37)%140))*1000*(cur=='AED'?3:1),profit=Math.round(rev*(10+k%7)/100);
-   const cd=!back?l.createdDate:addDays(l.createdDate,1)<=day(first,days)?addDays(l.createdDate,1):l.createdDate;
-   /* closure: some already passed this month, some still ahead, some in later months */
-   const closure=!back?(i%3==0?day(first,Math.max(1,t.getDate()-1-i%3)):i%3==1?day(first,new Date(y,m+1,0).getDate()-i):ymd(new Date(y,m+1+i%2,5+i*3))):addDays(cd,20+i*9);
-   const inq=i%2==0?[{no:'INQ-D'+pad(++iq),createdDate:cd,status:'New',deleted:false}]:[];
-   const quo=i%4==0?[{no:'QTN-D'+pad(++qt),createdDate:cd,status:'Open',deleted:false,fromInquiry:inq[0]?inq[0].no:''}]:[];
-   const o={id:'DBDO'+k,dbDemo:true,no:k+1,n:`${l.name} - ${ln[0]} ${ln[3]=='Air Shipment'?'Air':'Sea'} Freight${i==mine.length?' (repeat)':''}`,party:l.name,ploc:l.loc,contact:'',start:cd,closure,owner:u,createdBy:u,createdDate:cd,d:cd,branch:'A',
-    stage:OS[(i+(back?ui+pi:0))%OS.length],type:['New Business','Bid','Expansion','Routing Order'][k%4],pri:'Medium',notes:'Demo record for the Sales dashboard',svc:ln[3],dir:'Import',move:'',orig:ln[1],dest:ln[2],lane:ln[0],inco:'DAP',recur:'One Time',vol:'',ship:'',source:l.source,sjt:'',comm:'',commodity:'',
-    cur,rev:`${cur} ${rev.toLocaleString('en-US')}`,profit:`${cur} ${profit.toLocaleString('en-US')}`,eprofit:profit,prob:0,inquiries:inq,quotations:quo};
-   S.data.opps.push(o);myOpps.push(o);
+ const month=back=>{const first=new Date(y,m-back,1);return [first,back?new Date(y,m-back+1,0).getDate():t.getDate()]};
+ let n=0,on=Math.max(0,...S.data.opps.map(o=>+o.no||0)),an=0,iq=0,qt=0,lc=0,oc=0;
+ const mkLead=(u,cd,conv,extra)=>{
+  const k=n++,name=`${DBD_NAMES[k%DBD_NAMES.length]} ${DBD_KIND[(k*3+Math.floor(k/DBD_NAMES.length))%DBD_KIND.length]}`;
+  const lead={id:pre+'L'+k,dbDemo:true,name:S.data.leads.some(l=>l.name==name)?name+' '+br+k:name,loc:'Dover, United Kingdom',city:'Dover',country:'United Kingdom',state:'',zip:'',a1:'Demo Park '+(k+1),a3:'',addr:`Demo Park ${k+1}, Dover, United Kingdom`,
+   stage:LS[k%LS.length],status:'Active',temp:['Hot','Warm','Cold'][k%3],source:SOURCES[[0,5,1,0,2,3,0,1,4,5,2,0,1][k%13]],owner:u,createdBy:u,createdDate:cd,d:cd,branch:br,fav:false,role:'Customer',code:'DEMO'+br+(100+k),
+   industry:'',notes:'Demo record for the Sales dashboard',short:'',legal:'',cemail:'',cphone:'',web:'',service:'',networks:'',pc:'',pcEmail:'',pcPhone:'',pcDesig:'',convStatus:conv?'Converted':'Pending',...extra};
+  if(conv)lead.convertedAt=conv;
+  S.data.leads.push(lead);lc++;return lead;
+ };
+ const mkOpp=(u,party,cd,closure,extra)=>{
+  const k=on++,j=oc++,ln=DBD_LANES[(j+Math.floor(j/5))%DBD_LANES.length],cur=['GBP','USD','EUR','GBP','AED'][j%5];
+  const rev=(18+((j*37)%140))*1000*(cur=='AED'?3:1),profit=Math.round(rev*(10+j%7)/100);
+  const o={id:pre+'O'+j,dbDemo:true,no:k+1,n:`${party} - ${ln[0]} ${ln[3]=='Air Shipment'?'Air':'Sea'} Freight`,party,ploc:'Dover, United Kingdom',contact:'',start:cd,closure,owner:u,createdBy:u,createdDate:cd,d:cd,branch:br,
+   stage:OS[j%OS.length],type:['New Business','Bid','Expansion','Routing Order'][j%4],pri:'Medium',notes:'Demo record for the Sales dashboard',svc:ln[3],dir:'Import',move:'',orig:ln[1],dest:ln[2],lane:ln[0],inco:'DAP',recur:'One Time',vol:'',ship:'',source:'',sjt:'',comm:'',commodity:'',
+   cur,rev:`${cur} ${rev.toLocaleString('en-US')}`,profit:`${cur} ${profit.toLocaleString('en-US')}`,eprofit:profit,prob:0,
+   inquiries:j%2?[]:[{no:'INQ-D'+br+pad(++iq),createdDate:cd,status:'New',deleted:false}],quotations:j%4?[]:[{no:'QTN-D'+br+pad(++qt),createdDate:cd,status:'Open',deleted:false,fromInquiry:''}]};
+  if(j%9==8)Object.assign(o,{lane:'',orig:'',dest:'',n:`${party} - Freight`});
+  Object.assign(o,extra);S.data.opps.push(o);return o;
+ };
+ [0,1,2,3,4,5,6,11,12,13,14,15,16,17].forEach(back=>{
+  const [first,days]=month(back);
+  full.forEach((u,ui)=>{
+   const count=(NUM[back]||[1,1,1,1,1,1,1,1,1,1,1])[ui],mine=[];
+   for(let i=0;i<count;i++){
+    const cd=day(first,1+(i*2+ui)%days);
+    let cvd=addDays(cd,2+i%4);const lim=back?day(first,days):today;if(cvd>lim)cvd=lim;
+    mine.push(mkLead(u,cd,(i+ui)%3==0?at(cvd,6):null));
+   }
+   const list=mine.length?[...mine,mine[0]]:[];
+   const myOpps=list.map((l,i)=>{
+    const cd=l.createdDate;
+    const closure=back?addDays(cd,20+i*9):i%3==0?day(first,Math.max(1,t.getDate()-1)):i%3==1?day(first,new Date(y,m+1,0).getDate()-i):ymd(new Date(y,m+1+i%2,5+i*3));
+    return mkOpp(u,l.name,cd,closure,{source:l.source,ploc:l.loc});
+   });
+   /* activities: this month also gets upcoming ones; only for the first four users */
+   if(ui<4&&myOpps.length){
+    const add=(d,h,i)=>{
+     const o=myOpps[i%myOpps.length],type=['Call','Email','Meeting','Task','Call','Meeting','Email','Call'][(i+ui)%8];
+     const title={Call:'Follow-up call',Email:'Rate offer email',Meeting:'Review meeting',Task:'Prepare tender documents'}[type];
+     S.data.acts.push({id:pre+'A'+(an++),dbDemo:true,title:`${title} - ${o.party}`,type,startInstant:at(d,h),createdDate:d>today?today:d,party:o.party,opp:o.n,contacts:[],owner:u,creator:u,team:[],branch:br,status:d>today?AS[0]:AS[i%AS.length],pri:['High','Medium','Low'][i%3],notes:'',dir:'Outgoing',purpose:'Follow Up',outcome:'',subj:'',link:'',mtype:'',durH:'0',durM:'30',reminderOffsetMin:null,reminderInstant:''});
+    };
+    const actN=back==0?12:back==1?8:3;
+    for(let i=0;i<actN;i++)add(day(first,1+(i+ui)%days),3+i%6,i);
+    if(!back)for(let i=0;i<3;i++)add(addDays(today,1+i*2+ui%2),4+i,i);
+   }
   });
-  /* activities: spread over the period; this month also gets upcoming ones */
-  const add=(d,h,i)=>{
-   const o=myOpps[i%myOpps.length],type=['Call','Email','Meeting','Task','Call','Meeting','Email','Call'][(i+ui)%8];
-   const title={Call:'Follow-up call',Email:'Rate offer email',Meeting:'Review meeting',Task:'Prepare tender documents'}[type];
-   S.data.acts.push({id:'DBDA'+(an++),dbDemo:true,title:`${title} - ${o.party}`,type,startInstant:at(d,h),createdDate:d>today?today:d,party:o.party,opp:o.n,contacts:[],owner:u,creator:u,team:[],branch:'A',status:d>today?AS[0]:AS[i%AS.length],pri:['High','Medium','Low'][i%3],notes:'',dir:'Outgoing',purpose:'Follow Up',outcome:'',subj:'',link:'',mtype:'',durH:'0',durM:'30',reminderOffsetMin:null,reminderInstant:''});
-  };
-  for(let i=0;i<actN;i++)add(day(first,1+(i+ui)%days),3+i%6,i);
-  if(!back)for(let i=0;i<4;i++)add(addDays(today,1+i*2+ui%2),4+i,i);
- }));
- S.data.dbDemoMonth=today.slice(0,7);
+  if([0,1,12].includes(back))for(let i=0;i<2;i++)mkOpp(onlyOpps,i?'Atlas Freight Partners':'Corvid Trading',day(first,1+(i*3)%days),addDays(day(first,1),50+i*10),{});
+ });
+ const [cur0]=month(0),[prev,prevDays]=month(1),[old]=month(2);
+ /* only an Estimated Closure Date in the current month */
+ for(let i=0;i<2;i++)mkOpp(onlyClose,i?'Halcyon Imports':'Juniper Exports',day(old,6+i*8),day(cur0,12+i*5),{});
+ /* created last month, converted this month; and one converted at 22:30 UTC on the last day of last month */
+ mkLead(base[0],day(prev,Math.min(20,prevDays)),at(day(cur0,Math.min(3,t.getDate())),9),{id:pre+'LLATE'});
+ mkLead(base[1]||base[0],day(prev,Math.min(24,prevDays)),`${day(prev,prevDays)}T22:30:00.000Z`,{id:pre+'LMID'});
+ /* special amounts in the current month: no exchange rate, blank revenue, blank profit */
+ const d1=day(cur0,Math.min(2,t.getDate())),cl=day(cur0,20);
+ mkOpp(base[0],'Santos Coffee Export',d1,cl,{cur:'BRL',rev:'BRL 90,000',profit:'BRL 9,000',eprofit:9000});
+ mkOpp(base[1]||base[0],'Blank Revenue Trading',d1,cl,{rev:'',erev:null});
+ mkOpp(base[2]||base[0],'Blank Profit Trading',d1,cl,{profit:'',eprofit:null});
+ const st=S.data.dbDemo||(S.data.dbDemo={ver:DBD_VER,month:today.slice(0,7),br:[]});
+ st.br.push(br);
 }
-/* keep the demo records in step with the switch and with the current month; never add them to a blank prototype */
+/* keep the demo records in step with the switch, the month and the logged-in branch; never add them to a blank prototype */
 function dbdSync(){
  if(!S||!S.data)return;
  let blank=false;try{blank=localStorage.getItem('fos.ui2.blank')=='1'}catch(e){}
- const month=todayAct().slice(0,7),has=!!S.data.dbDemoMonth;
- if(has&&(!SPSET.db.demo||S.data.dbDemoMonth!=month))dbdRemove();
- if(SPSET.db.demo&&!S.data.dbDemoMonth&&!blank&&S.data.leads.length)dbdAdd();
+ const month=spToday().slice(0,7),st=S.data.dbDemo,on=SPSET.db.demo&&!blank;
+ if(S.data.dbDemoMonth||(st&&(!on||st.month!=month||st.ver!=DBD_VER)))dbdRemove();
+ if(!on){dbdUsersRemove();return}
+ if(!S.data.leads.length)return;
+ dbdUsersAdd();
+ const want=[...new Set(['A',S.lb])];
+ ((S.data.dbDemo||{}).br||[]).filter(b=>!want.includes(b)).forEach(b=>dbdRemove(b));
+ want.forEach(b=>{if(!((S.data.dbDemo||{}).br||[]).includes(b))dbdAdd(b)});
 }
 const dbdRenderBase=render;
 render=function(){dbdSync();dbdRenderBase()};
